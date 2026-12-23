@@ -1,0 +1,12 @@
+# Delivery knowledge only. Stack, teams and status live in the setup file.
+apiVersion: prayog/v1
+kind: ServiceCatalog
+services:
+  mk47app-meta:
+    owner: owners
+    type: meta
+    description: Control-plane for MK47App
+  mk47app-design:
+    owner: owners
+    type: solution-design
+    description: Design lanes for MK47App — impact, solution, plan, and UX

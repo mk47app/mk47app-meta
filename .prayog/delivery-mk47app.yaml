@@ -1,0 +1,15 @@
+# Programme delivery choices. Keys left out take the contract default.
+apiVersion: prayog/v1
+kind: Delivery
+
+deciders:
+  intent-decider: owners
+  design-decider: owners
+  release-decider: owners
+  housekeeping-decider: owners
+
+programme_code: MK47APP
+
+repos:
+  mk47app-meta: {code: META}
+  mk47app-design: {code: DSN}

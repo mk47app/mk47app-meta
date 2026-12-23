@@ -1,0 +1,23 @@
+# Programme setup facts. Delivery rules: delivery-mk47app.yaml
+apiVersion: launchpad/v1
+kind: Setup
+org: mk47app
+code_host: github
+prayog:
+  source: https://github.com/drivestream-lab/prayog-skills.git
+  ref: v3.0.0-rc.9.2
+  channel: pre-release
+branches: {integration: develop, release: main}
+board: {name: MK47App}
+teams: [owners]
+stacks: {}
+repos:
+  mk47app-meta:
+    role: meta
+    stack: meta-pm
+    visibility: public
+    teams: {owners: maintain}
+  mk47app-design:
+    role: solution-design
+    stack: solution-design
+    visibility: public
