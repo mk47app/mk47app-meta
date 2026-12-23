@@ -1,4 +1,4 @@
-**Revision:** 4
+**Revision:** 6
 
 # Metrics Plan: Local Deal Discovery
 
@@ -81,7 +81,8 @@ Expected shape: a sharp early drop, then a flat line. A curve that keeps falling
 
 **Key funnels**
 - Shopper: watched → claimed → redeemed
-- Shop: signed up → first video live → first redemption → still posting at week 8
+- Shop: signed up → verified → first video live → first redemption → still posting at week 8
+- Videos: submitted → passed review → published. Rejections are counted by reason, including showing a person
 
 ### 4. Guardrail Metrics
 
@@ -93,15 +94,21 @@ Below 50 events, review each case instead of using a percentage.
 | Reports of wrong price, wrong offer or item not available | Under 2% of redemptions |
 | Views rejected as suspect | Investigate above 5% |
 | Redemptions by shop staff, or repeated by one shopper at one shop in a week | Investigate above 10% |
-| Redemption uptime, confirmation time and video start time | Within the vision's interim targets |
-| Videos published the day they arrive | At least 90% |
+| Redemption uptime, confirmation time and video start time | 99.5% a month; 10 seconds; 2 seconds on 4G and 4 on slower networks, for 95% of plays |
+| Videos that pass review published the day they arrive | At least 90% |
 | Takedown and data deletion requests met within legal deadlines | 100% |
+| Approved videos rechecked by the platform admin | At least 10% a week |
+| Published videos found to show a person or break content rules | Zero; each one is reviewed |
+| Reported videos (hidden automatically) restored or removed | Within 2 hours in working hours, otherwise by next morning |
+| Videos hidden or removed wrongly | Investigate above 2% of reports, or any repeat |
+| Unauthorised access to personal data | Zero |
 
 ### 5. Stakeholder Views
 
 | Consumer | View | Key metrics | Decision it drives |
 |---|---|---|---|
 | Founder | Town health, weekly | North Star, both input tables, retention | What to fix. Open another town only when this one meets its month-6 volumes and half its shops post weekly |
+| Platform admin | Safety queue, daily and on alert | Open reports, time to act, rule breaks by shop and operator | What to remove, whom to suspend, what rule to tighten |
 | Local operator | Follow-up list, daily | New sign-ups, videos waiting, shops silent for 7 days, refused coupons | Whom to publish, visit or call today |
 
 ### 6. Measurement Cadence & Success Thresholds
@@ -126,3 +133,5 @@ The operator checks daily; the founder reviews weekly and decides at week 8.
 - rev 2 — Made both metric paths add up, set a weekly target and defined terms. See product-foundation/critique/metrics-critique.md
 - rev 3 — Moved price and cost figures to go-to-market.
 - rev 4 — Removed material deferred to go-to-market.
+- rev 5 — Added trust and safety guardrails and the platform admin view.
+- rev 6 — Added recheck, wrongful removal and access guardrails; tracked rejections.

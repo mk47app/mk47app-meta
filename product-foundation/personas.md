@@ -3,7 +3,7 @@
 > Reference these in all UX decisions, user stories, and NFR trade-offs.
 > All details are hypotheses: no shopper, shop owner or operator has been interviewed yet.
 
-**Revision:** 4
+**Revision:** 6
 
 **Primary shopper:** Kavita, the village shopper. **Primary shop:** Rajesh, the established shop owner. Where needs conflict, theirs come first.
 
@@ -68,9 +68,10 @@
 - Little footfall and a small budget
 - Posts on WhatsApp status reach only people he already knows
 - Would stop posting if views brought nobody in
+- Finds it hard to show clothes or footwear well without a person in the video
 
 #### Behaviors
-- Records phone videos, irregularly
+- Records phone videos of products, irregularly
 - Tries low-cost ideas and drops them quickly if nothing happens
 
 #### A Day in Their Life
@@ -144,8 +145,32 @@
 #### A Day in Their Life
 *Mornings go on checking and publishing videos, afternoons on visiting shops. Success is a full, fresh feed and owners who send videos without being chased.*
 
+---
+
+### Persona 7: Priya, the platform admin
+**Role:** On our side; answers for safety and trust across all towns (the founder may hold this role at first)
+**Age Range:** 28–45
+**Tech Literacy:** High
+
+#### Goals
+- Keep obscene, junk, misleading or unlawful videos away from shoppers
+- Act on reports and legal notices within their deadlines
+
+#### Frustrations
+- A bad video that passed review harms trust in a whole town
+- Reports and notices can arrive at any hour
+
+#### Behaviors
+- Sets the content rules and checks a sample of operators' approvals; her call overrides an operator's on doubtful videos
+- Warns, suspends or removes shops that break the rules, and handles their appeals
+
+#### A Day in Their Life
+*The morning starts with open reports and any notice from overnight; later they check a few approved videos from each town. Some days a shop disputes a suspension or an operator has let something through. Success is that nothing harmful stayed visible and every complaint has an answer.*
+
 ## Revision Log
 
 - rev 2 — Sharing is by link only, not by sending the video.
 - rev 3 — Named primary users and added reasons each would stop. See product-foundation/critique/personas-critique.md
 - rev 4 — Removed material deferred to go-to-market.
+- rev 5 — Added the platform admin; videos show products, not people.
+- rev 6 — Noted the difficulty of product-only videos and who decides on doubtful ones.
