@@ -1,14 +1,14 @@
-**Revision:** 3
+**Revision:** 6
 
 # Product Vision: Local Deal Discovery
 
 ## 1. Product Vision
 
-**Every shopper in tier 2/3/4 India checks what nearby shops offer before buying online.**
+**Every shopper in India's tier 2/3/4 towns, and the villages around them, checks what nearby shops offer before buying online.**
 
 Shoppers discover products through short videos, then buy from Amazon or Flipkart because local shops are missing from that moment, even when a shop nearby has the item today at the same or a lower price. We believe putting local shops into short video will win back some of those purchases. This is unproven.
 
-**We are winning when** shoppers return weekly, shops keep posting and paying, and redeemed coupons grow town by town.
+**We are winning when** shoppers check it before each market visit or big purchase, shops keep posting and paying, and redeemed coupons grow town by town.
 
 **Market:** local retail shops selling goods. Restaurants and services come later.
 
@@ -34,14 +34,16 @@ Two things make it work:
 |---|---|
 | Price-checking buyer | "Before I order this phone accessory or appliance, is it cheaper and available nearby?" |
 | Family shopper | "Before we go to the market, what is worth seeing?" |
+| **Village shopper** (primary shopper) | "Is it worth the trip to town?" |
 | New shop owner | "Let people nearby know I exist." |
-| Pamphlet-printing shop owner | "Show me what my promotion money brings back." |
+| **Established shop owner** (primary paying customer) | "Show me what my promotion money brings back." |
+| Local operator (our side) | "Keep shops posting and the feed fresh." |
 
 ## 4. Platform & Surface Strategy
 
 Assumes shoppers use Android phones and shop owners already use WhatsApp.
 
-* **Launch, in order:** (1) WhatsApp for shops, so supply exists first; (2) an internal web console for our local operator; (3) a mobile shopper experience on Android, where a shared deal opens without installing anything. Native app or installable website is still open.
+* **Launch, in order:** (1) WhatsApp for shops, so supply exists first; (2) an internal web console for our local operator; (3) a mobile shopper experience on Android, where a shared deal link opens without installing anything. Native app or installable website is still open.
 * **Later:** iOS for shoppers; a self-serve shop app.
 * **Excluded:** desktop, TV and wearables for shoppers, since none fits a quick video followed by a shop visit.
 
@@ -49,15 +51,15 @@ Assumes shoppers use Android phones and shop owners already use WhatsApp.
 
 **MVP: prove that a video can bring a buyer to a counter**
 1. Nearby short-video deal feed, in the shopper's language
-2. One-time coupon, redeemed at the shop
-3. Call, message or get directions to the shop
+2. One-time coupon, saved for the next visit and redeemed at the shop
+3. Call, message or get directions to the shop, and share a deal as a link
 4. Video submission by message, reviewed before publishing
 5. Shop results per video, with pay-per-view charging under a shop-set limit
 6. Reporting, takedown and protection against fake views and coupon misuse
 
 **Future:** category expansion, restaurants and services, deal alerts, self-serve publishing, featured and brand-funded promotion, demand insights.
 
-**Not planned:** delivery, in-app payment, platform-funded discounts, rewards games.
+**Not planned:** sending the video file itself, delivery, in-app payment, platform-funded discounts, rewards games.
 
 ## 6. Non-Functional Requirements (NFRs)
 
@@ -84,3 +86,6 @@ Internal: `idea_brief.md`, `competitive-analysis.md` (rev 2). Legal points rest 
 ## Revision Log
 
 - rev 3 — Tightened to vision level; PRD-level rules removed. See product-foundation/critique/vision-critique.md
+- rev 4 — Added villages around the towns and the village shopper.
+- rev 5 — Deals are shared by link only, not as video files.
+- rev 6 — Aligned with personas: primary users, operator, saved coupons, success measure.
