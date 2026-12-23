@@ -15,8 +15,7 @@ owners lose to e-commerce players, and buyers have to wait.
 
 ## Solution
 Consumers watch 10–15 second deal videos from nearby local retailers and receive
-discount coupons. Retailers pay ₹0.25 per video view. Coupons are redeemed at the
-shop, closing the attribution loop.
+discount coupons. Coupons are redeemed at the shop, closing the attribution loop.
 
 ## Potential Users
 - Consumers in tier 2/3/4 Indian towns
@@ -26,7 +25,6 @@ shop, closing the attribution loop.
 - Short (10–15 second) deal videos from nearby local retailers
 - Discount coupons for viewers
 - Coupon redemption at the shop, attributed back to the video
-- Retailer billing at ₹0.25 per video view
 
 ## Market / Industry
 Hyperlocal retail discovery and local advertising in tier 2/3/4 India.

@@ -3,9 +3,9 @@
 > Reference these in all UX decisions, user stories, and NFR trade-offs.
 > All details are hypotheses: no shopper, shop owner or operator has been interviewed yet.
 
-**Revision:** 3
+**Revision:** 4
 
-**Primary shopper:** Kavita, the village shopper. **Primary paying customer:** Rajesh, the established shop owner. Where needs conflict, theirs come first.
+**Primary shopper:** Kavita, the village shopper. **Primary shop:** Rajesh, the established shop owner. Where needs conflict, theirs come first.
 
 ---
 
@@ -67,7 +67,7 @@
 #### Frustrations
 - Little footfall and a small budget
 - Posts on WhatsApp status reach only people he already knows
-- Would stop paying if views brought nobody in
+- Would stop posting if views brought nobody in
 
 #### Behaviors
 - Records phone videos, irregularly
@@ -79,18 +79,18 @@
 ---
 
 ### Persona 4: Rajesh, the established shop owner
-**Role:** Has run a clothing or electronics shop for many years, and pays for printed leaflets to advertise offers
+**Role:** Has run a clothing or electronics shop for many years, and uses printed leaflets to advertise offers
 **Age Range:** 38–55
 **Tech Literacy:** Medium (uses WhatsApp and UPI comfortably, avoids learning new tools)
 
 #### Goals
 - Keep customers from moving to online shopping
-- Know whether advertising money brings people in
+- Know whether advertising brings people in
 
 #### Frustrations
-- Leaflets cost money, and he can't tell if anyone came because of them
+- He can't tell if anyone came because of his leaflets
 - Customers quote online prices at his counter
-- Would stop if he paid for views with no visits, the discount ate his margin, or redeeming coupons slowed the counter
+- Would stop if views brought no visits, the discount ate his margin, or redeeming coupons slowed the counter
 
 #### Behaviors
 - Prints leaflets around festivals and sales
@@ -148,3 +148,4 @@
 
 - rev 2 — Sharing is by link only, not by sending the video.
 - rev 3 — Named primary users and added reasons each would stop. See product-foundation/critique/personas-critique.md
+- rev 4 — Removed material deferred to go-to-market.

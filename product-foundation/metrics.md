@@ -1,4 +1,4 @@
-**Revision:** 3
+**Revision:** 4
 
 # Metrics Plan: Local Deal Discovery
 
@@ -30,18 +30,18 @@ It reflects value to both sides: a shopper went to a shop because of the product
 
 The claim figures are demanding and are the weakest part of this path. At 20% claiming 2 each, the same 25 redemptions would need about 780 weekly shoppers.
 
-**Money**
+**Scale**
 
 | Input | Why it matters | Month 6 |
 |---|---|---|
 | Weekly shoppers | Source of views | 1,800 |
-| Billable views per weekly shopper | Depth of viewing | 13 a week |
-| Paying shops | Who is charged | 200 |
-| Billable views per paying shop | Their spending limits must allow it | 500 a month |
+| Qualified views per weekly shopper | Depth of viewing | 13 a week |
+| Active shops | Supply at scale | 200 |
+| Qualified views per active shop | Reach each shop gets | 500 a month |
 
-1,800 × 13 × 4.3 weeks = about 100,000 billable views a month = 200 shops × 500 views.
+1,800 × 13 × 4.3 weeks = about 100,000 qualified views a month = 200 shops × 500 views.
 
-**Chain:** visits → shops keep posting and paying → **the town pays for itself**, meaning view fees cover the operator and running costs. Price, cost and break-even volume are settled at go-to-market; the month-6 volumes are to be rechecked then.
+**Chain:** visits → shops see results and keep posting → **the town sustains itself**: enough shops stay active to justify running it.
 
 ### 3. Lifecycle Metric Definitions
 
@@ -49,10 +49,9 @@ The claim figures are demanding and are the weakest part of this path. At 20% cl
 |---|---|
 | Shopper | A person (counted by device until sign-up) who watched at least one video. "Weekly" means in the last 7 days |
 | Nearby | In the town, or a village that shops there |
-| Billable view (proposed) | A full watch by a nearby shopper, counted once per shopper per video per day |
+| Qualified view (proposed) | A full watch by a nearby shopper, counted once per shopper per video per day |
 | Return | Watches at least one video on a later day |
 | Redemption rate | Of coupons that were redeemed or have expired, the share redeemed. Expiry (proposed): 14 days, to cover a village visit |
-| Paying shop | Charged at least once in the last 30 days |
 
 Shopper measures are reported separately for **village and town** shoppers.
 
@@ -76,7 +75,7 @@ Shopper measures are reported separately for **village and town** shoppers.
 |---|---|---|
 | Shopper returns within 30 days | Those who first watched 30 or more days ago | 40% |
 | Shopper returns within 7 days (early signal) | Those who first watched 7 or more days ago | 25% |
-| Shop still paying after 60 days | Those first charged 60 or more days ago; not readable at week 8 | 60% |
+| Shop still publishing after 60 days | Those whose first video is 60 or more days old; not readable at week 8 | 60% |
 
 Expected shape: a sharp early drop, then a flat line. A curve that keeps falling means no habit.
 
@@ -94,8 +93,6 @@ Below 50 events, review each case instead of using a percentage.
 | Reports of wrong price, wrong offer or item not available | Under 2% of redemptions |
 | Views rejected as suspect | Investigate above 5% |
 | Redemptions by shop staff, or repeated by one shopper at one shop in a week | Investigate above 10% |
-| Shop's cost per redemption | Track; limit set with pricing |
-| Shop charged beyond its limit | Zero |
 | Redemption uptime, confirmation time and video start time | Within the vision's interim targets |
 | Videos published the day they arrive | At least 90% |
 | Takedown and data deletion requests met within legal deadlines | 100% |
@@ -104,7 +101,7 @@ Below 50 events, review each case instead of using a percentage.
 
 | Consumer | View | Key metrics | Decision it drives |
 |---|---|---|---|
-| Founder | Town health, weekly | North Star, both input tables, retention, revenue against cost | What to fix. Open another town only when this one covers its cost and half its shops post weekly |
+| Founder | Town health, weekly | North Star, both input tables, retention | What to fix. Open another town only when this one meets its month-6 volumes and half its shops post weekly |
 | Local operator | Follow-up list, daily | New sign-ups, videos waiting, shops silent for 7 days, refused coupons | Whom to publish, visit or call today |
 
 ### 6. Measurement Cadence & Success Thresholds
@@ -120,7 +117,7 @@ The operator checks daily; the founder reviews weekly and decides at week 8.
 | Coupons redeemed, total | 100 or more | Under 30 |
 | Redemption rate | 8% or more | Under 3% |
 
-**Rethink** if any two measures fall in that column. Otherwise continue and fix the weakest input. **The town is not expected to pay for itself by week 8**; review at month 6, and rethink if fees cover under half the cost.
+**Rethink** if any two measures fall in that column. Otherwise continue and fix the weakest input. Month-6 volumes are not expected by week 8; review them at month 6, and rethink if qualified views are under half the target.
 
 > **Instrumentation note:** This plan defines *what* to measure. Events and properties are defined per feature in `prd-framework` and audited by `prd-framework-review`.
 
@@ -128,3 +125,4 @@ The operator checks daily; the founder reviews weekly and decides at week 8.
 
 - rev 2 — Made both metric paths add up, set a weekly target and defined terms. See product-foundation/critique/metrics-critique.md
 - rev 3 — Moved price and cost figures to go-to-market.
+- rev 4 — Removed material deferred to go-to-market.

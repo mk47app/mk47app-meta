@@ -1,4 +1,4 @@
-**Revision:** 6
+**Revision:** 7
 
 # Product Vision: Local Deal Discovery
 
@@ -8,7 +8,7 @@
 
 Shoppers discover products through short videos, then buy from Amazon or Flipkart because local shops are missing from that moment, even when a shop nearby has the item today at the same or a lower price. We believe putting local shops into short video will win back some of those purchases. This is unproven.
 
-**We are winning when** shoppers check it before each market visit or big purchase, shops keep posting and paying, and redeemed coupons grow town by town.
+**We are winning when** shoppers check it before each market visit or big purchase, shops keep posting, and redeemed coupons grow town by town.
 
 **Market:** local retail shops selling goods. Restaurants and services come later.
 
@@ -18,11 +18,11 @@ Shoppers discover products through short videos, then buy from Amazon or Flipkar
 |---|---|
 | Shoplook | Local shop videos, but no coupon or proof of visit described |
 | MyLocalGo | Video deals and redemption already; no video-level result for shops described |
-| DealChowk | Counter verification and paid promotion; no video-level result described |
+| DealChowk | Counter verification and deal ads; no video-level result described |
 | Instagram, YouTube | Huge audience, not organised around nearby offers today |
 | Amazon, Flipkart, quick commerce | Cannot show what a known local shop has now |
 
-Local deal videos are not new. **Our wedge: a shop sees which video brought a redeemed coupon to its counter, and pays only for reach it can judge by that result.**
+Local deal videos are not new. **Our wedge: a shop sees which video brought a redeemed coupon to its counter.**
 
 Two things make it work:
 - **Effortless supply:** a shop sends a 10–15 second video by message; we do the rest.
@@ -36,7 +36,7 @@ Two things make it work:
 | Family shopper | "Before we go to the market, what is worth seeing?" |
 | **Village shopper** (primary shopper) | "Is it worth the trip to town?" |
 | New shop owner | "Let people nearby know I exist." |
-| **Established shop owner** (primary paying customer) | "Show me what my promotion money brings back." |
+| **Established shop owner** (primary shop) | "Show me what my promotion brings back." |
 | Local operator (our side) | "Keep shops posting and the feed fresh." |
 
 ## 4. Platform & Surface Strategy
@@ -54,7 +54,7 @@ Assumes shoppers use Android phones and shop owners already use WhatsApp.
 2. One-time coupon, saved for the next visit and redeemed at the shop
 3. Call, message or get directions to the shop, and share a deal as a link
 4. Video submission by message, reviewed before publishing
-5. Shop results per video, with pay-per-view charging under a shop-set limit
+5. Shop results per video
 6. Reporting, takedown and protection against fake views and coupon misuse
 
 **Future:** category expansion, restaurants and services, deal alerts, self-serve publishing, featured and brand-funded promotion, demand insights.
@@ -89,3 +89,4 @@ Internal: `idea_brief.md`, `competitive-analysis.md` (rev 2). Legal points rest 
 - rev 4 — Added villages around the towns and the village shopper.
 - rev 5 — Deals are shared by link only, not as video files.
 - rev 6 — Aligned with personas: primary users, operator, saved coupons, success measure.
+- rev 7 — Removed material deferred to go-to-market.
