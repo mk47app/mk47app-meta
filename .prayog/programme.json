@@ -1,0 +1,30 @@
+{
+  "manifest_schema": 2,
+  "org": "mk47app",
+  "code_host": "github",
+  "meta_repo": "mk47app-meta",
+  "branches": {
+    "integration": "develop",
+    "feature": "feature/{id}",
+    "release": "main"
+  },
+  "board": {
+    "name": "MK47App"
+  },
+  "repos": {
+    "mk47app-meta": {
+      "role": "meta",
+      "stack": "meta-pm",
+      "status": "live",
+      "required_checks": {},
+      "check_apps": {}
+    },
+    "mk47app-design": {
+      "role": "solution-design",
+      "stack": "solution-design",
+      "status": "live",
+      "required_checks": {},
+      "check_apps": {}
+    }
+  }
+}
