@@ -5,7 +5,7 @@
 | Feature | Problem | Persona | Vision link | Vertical | Tag | Status |
 |---|---|---|---|---|---|---|
 | Nearby short-video deal feed, in the shopper's language | Shoppers can't see what local shops offer before buying online | Kavita, the village shopper | Vision: shoppers check nearby shops before buying online; metric: weekly shoppers | core | MVP | idea |
-| Shopper sign-up and consent | A shopper can't claim a coupon without identity and clear consent | Kavita, the village shopper | Vision NFR: Privacy & Compliance; metric: share of weekly shoppers who claim | core | MVP | idea |
+| Shopper sign-up and consent, asked only at coupon claim | A shopper can't claim a coupon without identity and clear consent | Kavita, the village shopper | Vision NFR: Privacy & Compliance; metric: share of weekly shoppers who claim | core | MVP | idea |
 | Offer and coupon setup, checked by the operator | An offer with unclear discount, conditions or validity leads to disputes at the counter | Rajesh, the established shop owner | Vision NFR: offers truthful with conditions visible; metric: live offers per town | core | MVP | idea |
 | Coupon claim and saved coupons | A shopper who visits days later needs the coupon still in hand, even on a weak network | Kavita, the village shopper | North Star: coupons redeemed per week; metric: share of weekly shoppers who claim | core | MVP | idea |
 | Counter verification and redemption | A slow or unclear check means refused coupons and uncounted visits | Rajesh, the established shop owner | Wedge: which video brought a redeemed coupon; North Star: coupons redeemed per week | core | MVP | idea |
