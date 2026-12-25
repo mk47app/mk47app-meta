@@ -25,6 +25,34 @@
       "status": "live",
       "required_checks": {},
       "check_apps": {}
+    },
+    "mk47app-api": {
+      "role": "service",
+      "stack": "python-fastapi",
+      "status": "planned",
+      "required_checks": {},
+      "check_apps": {}
+    },
+    "mk47app-console": {
+      "role": "frontend",
+      "stack": "nextjs-bff",
+      "status": "planned",
+      "required_checks": {},
+      "check_apps": {}
+    },
+    "mk47app-web": {
+      "role": "frontend",
+      "stack": "nextjs-bff",
+      "status": "planned",
+      "required_checks": {},
+      "check_apps": {}
+    },
+    "mk47app-shopper": {
+      "role": "frontend",
+      "stack": "android-kotlin",
+      "status": "planned",
+      "required_checks": {},
+      "check_apps": {}
     }
   }
 }

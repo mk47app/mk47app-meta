@@ -234,7 +234,11 @@
   "programme_code": "MK47APP",
   "repo_codes": {
     "mk47app-meta": "META",
-    "mk47app-design": "DSN"
+    "mk47app-design": "DSN",
+    "mk47app-api": "API",
+    "mk47app-console": "CON",
+    "mk47app-web": "WEB",
+    "mk47app-shopper": "SHP"
   },
   "task_id": "TSK-W{wave}-{nn}",
   "branches": {
