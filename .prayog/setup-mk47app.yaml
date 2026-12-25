@@ -21,3 +21,21 @@ repos:
     role: solution-design
     stack: solution-design
     visibility: public
+  mk47app-api:
+    role: service
+    stack: backend
+    visibility: public
+    status: planned
+    teams: {owners: maintain}
+  mk47app-console:
+    role: frontend
+    stack: web-console
+    visibility: public
+    status: planned
+    teams: {owners: maintain}
+  mk47app-shopper:
+    role: frontend
+    stack: shopper-app
+    visibility: public
+    status: planned
+    teams: {owners: maintain}

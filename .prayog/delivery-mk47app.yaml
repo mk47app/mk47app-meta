@@ -13,3 +13,6 @@ programme_code: MK47APP
 repos:
   mk47app-meta: {code: META}
   mk47app-design: {code: DSN}
+  mk47app-api: {code: API}
+  mk47app-console: {code: CON}
+  mk47app-shopper: {code: SHP}
