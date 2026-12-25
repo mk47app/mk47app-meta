@@ -10,3 +10,19 @@ services:
     owner: owners
     type: solution-design
     description: Design lanes for MK47App — impact, solution, plan, and UX
+  mk47app-api:
+    owner: owners
+    type: service
+    description: Backend for MK47App — WhatsApp video intake, coupon claim and redemption
+  mk47app-console:
+    owner: owners
+    type: frontend
+    description: Operator and admin web console
+  mk47app-web:
+    owner: owners
+    type: frontend
+    description: Public website and installable PWA — shared deal pages, feed and coupons
+  mk47app-shopper:
+    owner: owners
+    type: frontend
+    description: Android app for shoppers
