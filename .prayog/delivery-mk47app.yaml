@@ -15,4 +15,5 @@ repos:
   mk47app-design: {code: DSN}
   mk47app-api: {code: API}
   mk47app-console: {code: CON}
+  mk47app-web: {code: WEB}
   mk47app-shopper: {code: SHP}

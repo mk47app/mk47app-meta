@@ -10,7 +10,13 @@ prayog:
 branches: {integration: develop, release: main}
 board: {name: MK47App}
 teams: [owners]
-stacks: {}
+stacks:
+  python-fastapi:
+    constitution: {repo: drivestream-lab/python-services-rules, ref: v0.5.12}
+  nextjs-bff:
+    constitution: {repo: drivestream-lab/nextjs-bff-rules, ref: v0.1.6}
+  android-kotlin:
+    constitution: {repo: drivestream-lab/android-kotlin-rules, ref: v0.1.0}
 repos:
   mk47app-meta:
     role: meta
@@ -23,19 +29,25 @@ repos:
     visibility: public
   mk47app-api:
     role: service
-    stack: backend
+    stack: python-fastapi
     visibility: public
     status: planned
     teams: {owners: maintain}
   mk47app-console:
     role: frontend
-    stack: web-console
+    stack: nextjs-bff
+    visibility: public
+    status: planned
+    teams: {owners: maintain}
+  mk47app-web:
+    role: frontend
+    stack: nextjs-bff
     visibility: public
     status: planned
     teams: {owners: maintain}
   mk47app-shopper:
     role: frontend
-    stack: shopper-app
+    stack: android-kotlin
     visibility: public
     status: planned
     teams: {owners: maintain}
