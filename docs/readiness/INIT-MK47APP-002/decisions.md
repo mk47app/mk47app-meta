@@ -16,8 +16,8 @@ on-behalf-of: kmanoj845
 # Decisions — INIT-MK47APP-002
 
 - status: awaiting-owner
-- cycle: 1
-- checked-at: 2026-12-27T15:48:18Z
+- cycle: 2
+- checked-at: 2026-12-27T16:04:49Z
 
 ## Q1 — Is this item too much for one phase? · round 1, 1 of 47
 
@@ -1202,3 +1202,47 @@ on-behalf-of: kmanoj845
 - targets: PDC-24
 - from: outline Q22
 - provisional: A. After asking to record an offer, the operator sees that it is being recorded for at most 10 seconds. If there is no outcome by then, the attempt has failed: nothing from it is recorded, then or later, and the operator is told to try again. The 10 seconds are a proposed number that has not been tested.
+
+## Q48 — A part changed after the shop's agreement is confirmed · round 2, 1 of 2
+
+- question: Should the PRD say that changing any part after the shop's agreement is confirmed means confirming again?
+- scenario: The local operator confirms that the shop agreed, then changes the price before asking to record. The promote answer (Q18, option A) accepted this gap: REQ-07 (requirement: nothing is recorded without confirming that the shop agreed) does not say whether the earlier confirmation still counts. Choosing that shape accepted its con, and the PRD does not carry it.
+- example: A confirmation of the shop's agreement counts only for the parts as they stand when it is given. If any part is changed afterwards, the operator confirms again; otherwise nothing is recorded and the operator sees MSG-06 (message: confirm the shop's agreement).
+- recommendation: A — The item's objective is that an offer is created only with the shop's agreement, and one sentence closes the gap before anyone builds. B leaves that to a reading no requirement states.
+- rests-on: REQ-07 does not say that a change clears the confirmation [observed: docs/prd/INIT-MK47APP-002.md, requirements]; the objective says the operator creates an offer only with the shop's agreement [observed: docs/prd/INIT-MK47APP-002.md, OBJ-02]
+- options:
+
+| option | text | pros | cons | edit |
+|---|---|---|---|---|
+| **A** | Add the rule: a confirmation counts only for the parts as they stand when it is given; if a part changes, the operator confirms again before the offer is recorded | The text itself stops an offer the shop did not agree to | One more rule to build and test | {change: add the rule to REQ-07 and journey JRN-02, targets: REQ-07 and JRN-02 and a promote callout ref "Q18 A", new: REQ-07 also refuses with MSG-06 when a part was changed after the confirmation and the operator has not confirmed again} |
+| **B** | Keep the text as it is and record the gap as known and accepted, relying on the reading that REQ-07 already means this | No change to the requirements | A builder can read REQ-07 the other way, so a changed price could be recorded as agreed | {change: add a callout only, targets: manifest callouts, new: source promote, ref "Q18 A", the gap is accepted as known and REQ-07 is read as requiring a new confirmation} |
+
+- raiser: resolve-decisions
+- blocks: true
+- kind: user-visible
+- answer: 
+- round: 2
+- applies-to: 1
+- from: review unowned-con Q18-A
+
+## Q49 — Does the guardrail catch the harm this shape can cause · round 2, 2 of 2
+
+- question: Does the 40-word guardrail measure the harm that stating an offer part by part can cause, or is a second guardrail needed?
+- scenario: The harm of this shape is that the product records something other than what the shop agreed: a condition left out or changed to fit the parts. The guardrail only counts words. A short offer with a condition left out passes it. The kill limit (the shape fails if 2 or more of the first 10 test offers cannot be stated in the parts) does not fail on a single changed offer, and no number checks the rule that such an offer is not recorded. ASM-06 (kill assumption: the offers shops make can be stated in these separate parts) is not checked.
+- example: Second guardrail: none of the first 10 test offers states an agreed term changed or left out. The agreed terms of each offer are written down before it is stated, and the copy of the offer kept outside the product is compared with them.
+- recommendation: A — A word limit cannot see a dropped condition and can even push an operator to drop one. The extra step is small because the same 10 offers are already being checked.
+- rests-on: the guardrail counts only words [observed: docs/prd/INIT-MK47APP-002.md, success-measure]; a single misfit does not fail the shape [observed: docs/prd/INIT-MK47APP-002.md, success-measure]; the offers shops make can be stated in these separate parts [assumed: ASM-06]
+- options:
+
+| option | text | pros | cons | edit |
+|---|---|---|---|---|
+| **A** | Keep the 40-word guardrail and add one: no test offer states an agreed term changed or left out, 0 of the first 10, comparing the copy kept outside the product with terms written down before stating | Catches the harm directly, on offers already being checked | The agreed terms must be written down first for each of the 10 offers | {change: add a second guardrail, targets: success-measure section and the manifest success block, new: 0 of the first 10 test offers state an agreed term changed or left out} |
+| **B** | Keep the 40-word guardrail alone | No extra step in the check | A single offer with a dropped condition passes every number in the PRD | {change: none, targets: none, new: the guardrail stands as written} |
+
+- raiser: resolve-decisions
+- blocks: true
+- kind: success
+- answer: 
+- round: 2
+- applies-to: 1
+- from: review guardrail-fit success
