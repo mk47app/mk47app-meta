@@ -380,3 +380,29 @@ on-behalf-of: kmanoj845
 - round: 1
 - applies-to: 1
 - targets: R4, R9
+
+## Q16 — Is a test operator set up in advance? · round 2, 1 of 1
+
+- question: How should the PRD close the assumption that one test operator is already set up before anyone uses this item?
+- scenario: Deepak, the local operator, asks to record an offer for the test shop. Under REQ-08 (requirement: anyone not recognised as the local operator is refused), the product must already recognise him. Q1 moved setting up operators to a later phase and relied on one test operator being set up in advance. ASM-15 (assumption: a test operator is set up in advance) records that this was inferred from the preloaded test shop. The intake does not say it, and nobody has checked it. If it is false, every attempt is refused and no offer can be recorded.
+- example: One test operator is set up in advance, outside the product, as the test shop is. This is a decision, not a checked fact: the intake mentions only the test shop. Until it is done, every attempt to record an offer is refused with MSG-07 (message: this person cannot record an offer, and to ask the local operator to record it). No one is named to do it yet.
+- recommendation: C — Q1 already chose to rely on a test operator set up in advance, and no paper supports claiming A or B. C keeps that choice and makes the dependency visible to the owner.
+- rests-on: setting up operators was moved to a later phase, with one test operator set up in advance [observed: Q1]; the intake says one test shop is preloaded and does not mention a test operator [observed: intake § Context, Facts]; the product's services are planned, not live [observed: .prayog/programme.json]; only test data is used [observed: intake § Context, Policies]
+- options:
+
+| option | text | pros | cons | closes |
+|---|---|---|---|---|
+| **A** | Confirmed: someone has checked that a test operator is provided in advance, as the test shop is | The PRD stays as written and rests on a checked fact | True only if someone has checked; the record has to name who and the source, and no paper read here shows it | confirmed |
+| **B** | Refuted: no test operator is provided in advance, so this item has to include a way to set one up | The item does not depend on something nobody provides | Reopens Q1: adds a role, a flow and its refusals to a 2-week item, and the PRD goes back for revision | refuted |
+| **C** | Overridden: decided, without a check, that one test operator is set up in advance outside the product, as the test shop is. The PRD says that no offer can be recorded until that is done | Keeps the scope chosen in Q1 and says openly that this is a decision, not a fact | No one is named to do it; if it is not done, the item cannot be used or tested | overridden |
+
+- raiser: product-manager
+- blocks: true
+- kind: assumption
+- answer: C. One test operator is set up in advance, outside this item, by analogy with the preloaded test shop. This is a decision, not a checked fact: the intake says only that one test shop is preloaded and says nothing about an operator. Until the test operator is set up, every attempt to record an offer is refused with MSG-07. No one is named to do it yet. Keep visible for the owner: who sets up the test operator, and by when.
+- answered-by: acting
+- round: 2
+- applies-to: 1
+- targets: ASM-15
+- evidence: none
+- asked-to: PM
