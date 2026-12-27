@@ -430,3 +430,26 @@ on-behalf-of: kmanoj845
 - applies-to: 1
 - targets: PDC-03
 - supersedes: outline Q3
+
+## Q18 — Promote candidate 1 to the live PRD · round 4, 1 of 1
+
+- question: Should candidate 1, the only candidate, be promoted to the live PRD for this item?
+- scenario: Deepak, the local operator, records an offer for the test shop part by part, with the shop's agreement. Readiness passed candidate 1 in round 4 with no failing row, and the red team recorded no rival, so there is nothing to compare; only the product manager can promote. The red team found one gap in the text. Deepak confirms that the shop agreed, then changes the price before asking to record. REQ-01 (requirement: an offer is recorded with "the shop's agreement confirmed for this attempt") does not say whether the earlier confirmation still counts. The choice also settles PDC-06 (decision: the offer is stated part by part), which rests on ASM-06 (assumption: shops' offers can be stated in these separate parts), an accepted risk that nobody has checked.
+- example: Candidate 1 is promoted to the live PRD. It is the only candidate: the red team recorded no rival. Known gap: it does not say that changing a part after the shop's agreement is confirmed means confirming again.
+- recommendation: A — Candidate 1 passed every readiness row and no other shape meets the objective better. The gap can reach no real shop or shopper, because this item holds test data only and shows offers to nobody, so it does not justify another full round.
+- rests-on: candidate 1 is handed over with no material failure [observed: docs/readiness/INIT-MK47APP-002/report.md]; the red team recorded no rival [observed: docs/prd/INIT-MK47APP-002/2.md]; this item holds test data only and shows no offer to anyone [observed: docs/prd/INIT-MK47APP-002/1.md, REQ-10 and constraints]; shops' offers can be stated in the separate parts [assumed: ASM-06]
+- options:
+
+| option | text | pros | cons |
+|---|---|---|---|
+| **A** | Promote candidate 1 as it stands | The PRD moves on to the owner's decision packet and the PRD gate; it passed every readiness row and carries the objective word for word | The gap stays in the text: a part changed after the confirmation could be recorded without the shop agreeing to it, until a rule is added |
+| **B** | Do not promote yet: send candidate 1 back to its author to add one rule, that changing any part after the confirmation means confirming the shop's agreement again | The rule that an offer is created only with the shop's agreement is closed in the text before the PRD goes live | Another round of writing, readiness, red team and this step, for a gap that no readiness row failed |
+
+- raiser: product-manager
+- blocks: true
+- kind: promote
+- answer: A. Candidate 1 is promoted to the live PRD. It is the only candidate: the red team recorded no rival, and readiness round 4 found no failing row. This keeps the part-by-part shape (PDC-06). ASM-06 stays an accepted, unchecked risk with its limit of 2 in 10; promotion does not confirm it. Known gap, to keep visible for the owner: the PRD does not say in so many words that changing a part after the shop's agreement is confirmed means confirming again. The acting reading is that it does, because REQ-07 refuses an offer when the operator has not confirmed that the shop agreed 'to it', and a changed offer is not the one that was confirmed. The owner should confirm this reading, or have the rule added, before the PRD is signed. Promotion is not the owner's approval, and it settles none of the points left to the owner.
+- answered-by: acting
+- round: 4
+- applies-to: 1
+- targets: PDC-06
