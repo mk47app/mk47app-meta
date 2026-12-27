@@ -14,11 +14,13 @@ contributors: none
 model: claude-opus-5-6
 ---
 
-# Readiness — INIT-MK47APP-002, candidate 1, round 3
+# Readiness — INIT-MK47APP-002, candidate 1, round 4
 
 ## impact
 
-Handover **no**. Next step: **reshape**. One row fails, R15. The answer to Q17 added the stock statement to the success check. The outline decided that check and still has the old wording, so the outline has to be amended first. Nothing in the candidate itself is wrong.
+Handover **yes**. Next step: **handover**. No row fails. R15 (success measurable), the only failure last round, is cleared: the outline now carries the stock statement in the success check.
+
+This is not the owner's approval. Every answer the candidate rests on was given by someone acting for the owner, and the owner decides them in `decisions.md` after promote.
 
 ## grounding
 
@@ -30,20 +32,19 @@ Catalogue only; nothing here is mapped to code.
 
 ## questions
 
-No question was asked this round. The candidate carries the answers to Q16 (PDC-30) and Q17 (PDC-31). All 17 answers in `questions.md` were given by someone acting for the owner.
-
-**Log correction.** Q17 was recorded without naming the outline question it changes. This round added `supersedes: outline Q3` to it. Its question, options and answer are unchanged.
+No question was asked this round. No open question or open assumption is left in the candidate, and the reshape raised no new one. The outline's Q13 to Q29 match readiness Q1 to Q17 word for word: question, scenario, recommendation, answer and who answered.
 
 **For the owner**
 
-- Q17 changed what the success check counts. It is not in `decisions.md` yet; it goes there when the paper next hands over.
+- Q17 changed what the success check counts (PDC-31). It is now in `decisions.md` (Q22 there), right after the earlier success answer it adds to.
+- `decisions.md` was rebuilt this round and its entries renumbered: 47 entries, all open. They hold 29 different decisions and an opening question on whether the phase is too big. 17 decisions appear twice, because the reshape copied readiness Q1 to Q17 into the outline and the check wants one entry for each source. The packet's cap is 5, which is why it opens with that question.
 - No one is named to set up the test operator (ASM-15), to read the test offers, or to remove them before real shops are used.
 - ASM-06, the kill assumption, is a risk accepted by a bot. ASM-01 and ASM-09 were decided without asking anyone.
 - Whether refused and failed attempts must be traced is a security and privacy decision for the human (PDC-25).
 
 ## eval
 
-`prayog lint prd` on candidate 1: clean. Rows whose text did not change since round 2 keep their verdict.
+`prayog lint prd` on candidate 1: clean. Rows whose text did not change since round 3 keep their verdict. R8, R9, R15, R18, V5 and H1 were judged again on the text that changed.
 
 | Row | Verdict | Id and quote |
 |---|---|---|
@@ -56,17 +57,17 @@ No question was asked this round. The candidate carries the answers to Q16 (PDC-
 | R7 | PASS | nfr: all eight areas are specified or N/A with why; REQ-08 for security; performance: "within 10 seconds" |
 | R7a | PASS | nfr Security, PDC-26: "kept as plain text exactly as stated and is never acted on as an instruction" |
 | R7b | PASS | PDC-28 flow: "until real shops are to be used; removed before then, not by the product in this item"; PDC-13 flow is carried from the outline |
-| R8 | PASS | ASM-15 is now "overridden: One test operator is set up in advance, outside this item", as Q16 decided (PDC-30); no assumption is open; ASM-01 and ASM-09 are overridden (PDC-20, PDC-21); ASM-06 is an accepted risk with its sign |
-| R9 | PASS | open-questions: "None. The seven found while drafting were settled in readiness (PDC-14 and PDC-22 to PDC-27)"; PDC-30 and PDC-31 settle Q16 and Q17 |
+| R8 | PASS | ASM-15 now carries the outline's words: "one test operator is set up in advance, outside this item; no one is named to do it", "overridden" (PDC-30); ASM-13 carries both outline wordings; no assumption is open; ASM-01 and ASM-09 are overridden (PDC-20, PDC-21); ASM-06 is an accepted risk with its sign (PDC-15) |
+| R9 | PASS | open-questions: "None. The seven found while drafting were settled in readiness (PDC-14 and PDC-22 to PDC-27)"; no decision is pending |
 | R10 | PASS | non-goals, PDC-05: "reading a recorded offer back"; "Adjacent live PRDs: none. There is no live PRD" |
 | R11 | PASS | REQ-01: "The offer is recorded for that shop with the parts exactly as stated"; no control, layout, storage or framework is named |
 | R12 | PASS | actors: shop owner "Receives nothing from the product"; test reader "reads a copy of it outside the product"; REQ-10 covers viewing; PDC-14 covers setting up operators; nfr Migration: "there is no earlier offer record" |
 | R13 | PASS | CAP-01 to CAP-03: the catalogue has an "Operator and admin web console" and a backend; the PRD leaves the choice to the impact map (seams) |
 | R14 | PASS | CAP-01 lists JRN-01, JRN-02, JRN-03; JRN-01 has five numbered steps and ends "they see MSG-01"; CAP-03 lists JRN-04 |
-| R15 | FAIL | PDC-31: "the reader also says which stock promise each offer makes"; success-measure: "start and end dates, and whether the offer lasts while stock lasts or the shop holds the item in stock until the end date". The outline (Q3) still says "conditions, and start and end dates", so the carried words changed. The numbers, timing, guardrail (40 words) and kill limit (2 or more of 10, PDC-12) match |
+| R15 | PASS | success-measure, PDC-31: "whether the offer lasts while stock lasts or the shop holds the item in stock until the end date", the same words as the answer to outline Q29; "10 of the first 10 test offers"; guardrail "no offer is longer than 40 words" and kill "2 or more of the first 10 test offers" match outline Q11 (PDC-12) |
 | R16 | PASS | MSG-08: "Says the offer was not recorded because the shop is not known, and says to state a shop the product knows"; MSG-04 covers the wait; MSG-05 says "to try again" |
 | R17 | PASS | STA-02: "today is from the start date through the end date inclusive"; lifecycle stages carried (PDC-11); "today" is the local date where the shop is (PDC-27) |
-| R18 | PASS | CAP-01 to CAP-03 serve SCP-01 to SCP-03; PDC-14: "later: one test operator is set up in advance"; the outline's later items are carried |
+| R18 | PASS | CAP-01 to CAP-03 serve SCP-01 to SCP-03; the outline's four later items are carried word for word, among them "setting up who is a local operator (adding or removing operators)" (PDC-14) |
 
 | Row | Verdict | Severity | Id and quote |
 |---|---|---|---|
@@ -74,22 +75,23 @@ No question was asked this round. The candidate carries the answers to Q16 (PDC-
 | V2 | PASS | none | non-goals, PDC-05: "Adjacent live PRDs: none. There is no live PRD"; docs/prd/ holds only this item's candidate |
 | V3 | PASS | none | REQ-01: "acceptable dates" is bounded by REQ-03 and "however many words it has" by its own cell; no unexplained hit |
 | V4 | PASS | none | success-measure adds the stock statement, and the limits of the check, the manifest's success.counted and PDC-31 say the same; REQ-01: "as STA-01 or STA-02 by its dates" agrees with states |
-| V5 | PASS | none | PDC-30 cites ASM-15 and PDC-31 refines PDC-03, all defined; no closed OPQ is cited; prayog lint prd is clean |
-| H1 | PASS | none | success.counted "whether the offer lasts while stock lasts or the shop holds the item in stock until the end date" agrees with PDC-31; ASM-15 "overridden" agrees with PDC-30; every item below holds |
+| V5 | PASS | none | PDC-14 to PDC-31 now name outline Q13 to Q29 as their source, and each points to the right question; PDC-30 cites ASM-15 and PDC-31 refines PDC-03, all defined; no closed OPQ is cited; prayog lint prd is clean |
+| H1 | PASS | none | success.counted "whether the offer lasts while stock lasts or the shop holds the item in stock until the end date" agrees with PDC-31; ASM-15 "overridden" agrees with PDC-30; scope.later agrees with non-goals; every item below holds |
 
-Material FAILs: **1** (R15). Critical: **0**. Handover: **no**.
+Material FAILs: **0**. Critical: **0**. Handover: **yes**.
 
-R15 passed in round 2. What changed is Q17, folded as PDC-31.
+**Recommendation: handover**
 
-**Recommendation: reshape**
-
-1. Q17 changed the success measure that outline Q3 decided, and the outline does not carry the change yet (R15). The skill amends the outline through reshape.
-2. A revise of candidate 1 cannot clear this: the candidate already carries the answer, and the outdated words are in the outline.
+1. Candidate 1 has no material FAIL, no Critical, and a clean lint.
+2. The one row that failed last round (R15) is cleared: the outline and the candidate now state the success check in the same words.
 
 **Also seen, not failing rows**
 
-- Candidate 2 is a closed no-rival record, so it is not judged. Its lint fails with three `borrowed-answer` findings, for files it lists as read outside its read scope.
-- Candidate 2 says the text does not settle what happens when a part is changed after the shop's agreement is confirmed. REQ-07 refuses an offer recorded "without confirming that the shop agreed to it", which reads as the offer as finally stated, so no row fails. JRN-02 and JRN-03 do not show the operator confirming again.
+- The outline fails its own check with one `borrowed-answer` finding: its read list names the outline file it amended. The candidate says so in its callouts.
+- The outline's success-measure section and threshold say "holds the item until the end date", while its Q29 answer and the candidate say "holds the item in stock until the end date". The meaning is the same.
+- Three sentences of the candidate name the outline or readiness, which are deleted later: the discovered item in non-goals, the note above the assumptions, and open-questions. Each gives its PDC or ASM id, so nothing is lost.
+- Candidate 2 is a closed no-rival record, so it is not judged. It attacked an earlier version of candidate 1, and its lint fails with three `borrowed-answer` findings.
+- A part changed after the shop's agreement is confirmed: REQ-01 asks for the agreement "confirmed for this attempt", so no row fails, but JRN-02 and JRN-03 do not show the operator confirming again.
 
 ## manifest
 
@@ -97,7 +99,7 @@ R15 passed in round 2. What changed is Q17, folded as PDC-31.
 {
  "id": "INIT-MK47APP-002",
  "stage": "candidate-1",
- "round": 3,
+ "round": 4,
  "history": [
   {
    "round": 1,
@@ -115,6 +117,15 @@ R15 passed in round 2. What changed is Q17, folded as PDC-31.
    "candidate": 1,
    "action": "handover",
    "failed": [],
+   "consistency": false
+  },
+  {
+   "round": 3,
+   "candidate": 1,
+   "action": "reshape",
+   "failed": [
+    "R15"
+   ],
    "consistency": false
   }
  ],
@@ -151,14 +162,14 @@ R15 passed in round 2. What changed is Q17, folded as PDC-31.
    "artifact": "prd-candidate",
    "repo": "mk47app/mk47app-meta",
    "path": "docs/prd/INIT-MK47APP-002/1.md",
-   "commit": "4c2e8b213414e3698a5e1ba1375be03bd5dcb0fb",
+   "commit": "3cd5f2b91ec2ab067379f0ed53a8e56d9f784aea",
    "status": "unsigned"
   },
   {
    "artifact": "outline",
    "repo": "mk47app/mk47app-meta",
    "path": "docs/outline/INIT-MK47APP-002.md",
-   "commit": "4c2e8b213414e3698a5e1ba1375be03bd5dcb0fb",
+   "commit": "3cd5f2b91ec2ab067379f0ed53a8e56d9f784aea",
    "status": "unsigned"
   }
  ],
@@ -172,12 +183,17 @@ R15 passed in round 2. What changed is Q17, folded as PDC-31.
    "source": "outline",
    "what": "the outline is on the lane branch, not the integration branch, and its questions were answered by someone acting for the owner",
    "effect": "the owner may change what the candidate carries"
+  },
+  {
+   "source": "outline",
+   "what": "the outline fails its own check (borrowed-answer): its read list names the outline file it amended",
+   "effect": "no row of the candidate rests on it, but the outline does not pass its check as it stands"
   }
  ],
  "candidates": [
   {
    "n": 1,
-   "handover": "no",
+   "handover": "yes",
    "rows": {
     "R1": {
      "verdict": "PASS",
@@ -218,11 +234,11 @@ R15 passed in round 2. What changed is Q17, folded as PDC-31.
     },
     "R8": {
      "verdict": "PASS",
-     "quote": "ASM-15 is now \"overridden: One test operator is set up in advance, outside this item\", as Q16 decided (PDC-30); no assumption is open; ASM-01 and ASM-09 are overridden (PDC-20, PDC-21); ASM-06 is an accepted risk with its sign"
+     "quote": "ASM-15 now carries the outline's words: \"one test operator is set up in advance, outside this item; no one is named to do it\", \"overridden\" (PDC-30); ASM-13 carries both outline wordings; no assumption is open; ASM-01 and ASM-09 are overridden (PDC-20, PDC-21); ASM-06 is an accepted risk with its sign (PDC-15)"
     },
     "R9": {
      "verdict": "PASS",
-     "quote": "open-questions: \"None. The seven found while drafting were settled in readiness (PDC-14 and PDC-22 to PDC-27)\"; PDC-30 and PDC-31 settle Q16 and Q17"
+     "quote": "open-questions: \"None. The seven found while drafting were settled in readiness (PDC-14 and PDC-22 to PDC-27)\"; no decision is pending"
     },
     "R10": {
      "verdict": "PASS",
@@ -245,8 +261,8 @@ R15 passed in round 2. What changed is Q17, folded as PDC-31.
      "quote": "CAP-01 lists JRN-01, JRN-02, JRN-03; JRN-01 has five numbered steps and ends \"they see MSG-01\"; CAP-03 lists JRN-04"
     },
     "R15": {
-     "verdict": "FAIL",
-     "quote": "PDC-31: \"the reader also says which stock promise each offer makes\"; success-measure: \"start and end dates, and whether the offer lasts while stock lasts or the shop holds the item in stock until the end date\". The outline (Q3) still says \"conditions, and start and end dates\", so the carried words changed. The numbers, timing, guardrail (40 words) and kill limit (2 or more of 10, PDC-12) match"
+     "verdict": "PASS",
+     "quote": "success-measure, PDC-31: \"whether the offer lasts while stock lasts or the shop holds the item in stock until the end date\", the same words as the answer to outline Q29; \"10 of the first 10 test offers\"; guardrail \"no offer is longer than 40 words\" and kill \"2 or more of the first 10 test offers\" match outline Q11 (PDC-12)"
     },
     "R16": {
      "verdict": "PASS",
@@ -258,7 +274,7 @@ R15 passed in round 2. What changed is Q17, folded as PDC-31.
     },
     "R18": {
      "verdict": "PASS",
-     "quote": "CAP-01 to CAP-03 serve SCP-01 to SCP-03; PDC-14: \"later: one test operator is set up in advance\"; the outline's later items are carried"
+     "quote": "CAP-01 to CAP-03 serve SCP-01 to SCP-03; the outline's four later items are carried word for word, among them \"setting up who is a local operator (adding or removing operators)\" (PDC-14)"
     },
     "V1": {
      "verdict": "PASS",
@@ -282,12 +298,12 @@ R15 passed in round 2. What changed is Q17, folded as PDC-31.
     },
     "V5": {
      "verdict": "PASS",
-     "quote": "PDC-30 cites ASM-15 and PDC-31 refines PDC-03, all defined; no closed OPQ is cited; prayog lint prd is clean",
+     "quote": "PDC-14 to PDC-31 now name outline Q13 to Q29 as their source, and each points to the right question; PDC-30 cites ASM-15 and PDC-31 refines PDC-03, all defined; no closed OPQ is cited; prayog lint prd is clean",
      "severity": "none"
     },
     "H1": {
      "verdict": "PASS",
-     "quote": "success.counted \"whether the offer lasts while stock lasts or the shop holds the item in stock until the end date\" agrees with PDC-31; ASM-15 \"overridden\" agrees with PDC-30; every item below holds",
+     "quote": "success.counted \"whether the offer lasts while stock lasts or the shop holds the item in stock until the end date\" agrees with PDC-31; ASM-15 \"overridden\" agrees with PDC-30; scope.later agrees with non-goals; every item below holds",
      "severity": "none"
     }
    },
@@ -343,39 +359,32 @@ R15 passed in round 2. What changed is Q17, folded as PDC-31.
  "context_gaps": {
   "1": 0,
   "2": 0,
-  "3": 0
+  "3": 0,
+  "4": 0
  },
  "consistency": false,
  "folds": [],
- "regressions": [
-  {
-   "row": "R15",
-   "changed": [
-    "Q17",
-    "PDC-31"
-   ]
-  }
- ],
+ "regressions": [],
  "recommend": {
-  "action": "reshape",
+  "action": "handover",
   "reasons": [
    {
     "id": "1",
-    "text": "Q17 changed the success measure that outline Q3 decided, and the outline does not carry the change yet; the skill amends the outline through reshape",
-    "rows": [
-     "R15"
-    ]
+    "text": "candidate 1 is handover yes: no material FAIL, no Critical, and a clean lint",
+    "candidate": 1
    },
    {
     "id": "2",
-    "text": "a revise of candidate 1 cannot clear this: the candidate already carries the answer, and the outdated words are in the outline",
-    "candidate": 1
+    "text": "the one row that failed last round is cleared: the outline now carries the stock statement in the success check, in the candidate's words",
+    "rows": [
+     "R15"
+    ]
    }
   ]
  },
  "handoff": {
   "stage": "run-readiness",
-  "outcome": "reshape"
+  "outcome": "pass"
  }
 }
 ```
