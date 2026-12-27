@@ -15,9 +15,9 @@ on-behalf-of: kmanoj845
 
 # Decisions — INIT-MK47APP-002
 
-- status: awaiting-owner
+- status: resolved
 - cycle: 2
-- checked-at: 2026-12-27T16:04:49Z
+- checked-at: 2026-12-27T16:42:10Z
 
 ## Q1 — Is this item too much for one phase? · round 1, 1 of 47
 
@@ -36,7 +36,8 @@ on-behalf-of: kmanoj845
 - raiser: product-manager
 - blocks: true
 - kind: scope-change
-- answer: 
+- answer: B. One phase, as written: the local operator can record an offer in the product, and the owner decides the 46 entries below, which hold 29 different decisions (Owner's replies: "go ahead", then "i am approving sign off", to the coordinator's proposal to adopt every recommendation in decision-table.md as the owner's own answers; this entry was not put to the owner separately.)
+- answered-by: owner
 - round: 1
 - applies-to: 1
 - targets: PDC-05, R18
@@ -61,7 +62,8 @@ on-behalf-of: kmanoj845
 - raiser: product-manager
 - blocks: true
 - kind: scope-change
-- answer: 
+- answer: B. SCP-01 to SCP-03 only (Owner's replies: "go ahead", then "i am approving sign off", to the coordinator's proposal to adopt every recommendation in decision-table.md as the owner's own answers; this entry was not put to the owner separately.)
+- answered-by: owner
 - round: 1
 - applies-to: 1
 - targets: PDC-05
@@ -86,7 +88,8 @@ on-behalf-of: kmanoj845
 - raiser: product-manager
 - blocks: true
 - kind: scope-change
-- answer: 
+- answer: B. Later: a later phase, named in the PRD's Later list. In this item one test operator is set up in advance, as the test shop is (Owner's replies: "go ahead", then "i am approving sign off", to the coordinator's proposal to adopt every recommendation in decision-table.md as the owner's own answers; this entry was not put to the owner separately.)
+- answered-by: owner
 - round: 1
 - applies-to: 1
 - targets: PDC-14, R5, R18
@@ -111,7 +114,8 @@ on-behalf-of: kmanoj845
 - raiser: product-manager
 - blocks: true
 - kind: scope-change
-- answer: 
+- answer: B. Later: a later phase, named in the PRD's Later list. In this item one test operator is set up in advance, as the test shop is (Owner's replies: "go ahead", then "i am approving sign off", to the coordinator's proposal to adopt every recommendation in decision-table.md as the owner's own answers; this entry was not put to the owner separately.)
+- answered-by: owner
 - round: 1
 - applies-to: 1
 - targets: PDC-14, R5, R18
@@ -136,7 +140,8 @@ on-behalf-of: kmanoj845
 - raiser: product-manager
 - blocks: true
 - kind: budget
-- answer: 
+- answer: A. 2 weeks (Owner's replies: "go ahead", then "i am approving sign off", to the coordinator's proposal to adopt every recommendation in decision-table.md as the owner's own answers; this entry was not put to the owner separately.)
+- answered-by: owner
 - round: 1
 - applies-to: 1
 - targets: PDC-04
@@ -161,7 +166,8 @@ on-behalf-of: kmanoj845
 - raiser: product-manager
 - blocks: true
 - kind: shape
-- answer: 
+- answer: A. Part by part: the operator states items, price or discount, conditions, start date and end date each on its own, and the offer is not recorded while one is missing (Owner's replies: "go ahead", then "i am approving sign off", to the coordinator's proposal to adopt every recommendation in decision-table.md as the owner's own answers; this entry was not put to the owner separately.)
+- answered-by: owner
 - round: 1
 - applies-to: 1
 - targets: PDC-06
@@ -187,7 +193,8 @@ on-behalf-of: kmanoj845
 - raiser: product-manager
 - blocks: true
 - kind: assumption
-- answer: 
+- answer: C. Overridden: decided to go on without asking. Both are recorded as decisions with no evidence, and the owner sees each one before the PRD is signed (Owner's replies: "go ahead", then "i am approving sign off", to the coordinator's proposal to adopt every recommendation in decision-table.md as the owner's own answers; this entry was not put to the owner separately.)
+- answered-by: owner
 - round: 1
 - applies-to: 1
 - targets: ASM-01, ASM-09
@@ -215,7 +222,8 @@ on-behalf-of: kmanoj845
 - raiser: product-manager
 - blocks: true
 - kind: assumption
-- answer: 
+- answer: C. Overridden: decided to go on without asking. Both are recorded as decisions with no evidence, and the owner sees each one before the PRD is signed (Owner's replies: "go ahead", then "i am approving sign off", to the coordinator's proposal to adopt every recommendation in decision-table.md as the owner's own answers; this entry was not put to the owner separately.)
+- answered-by: owner
 - round: 1
 - applies-to: 1
 - targets: ASM-01, ASM-09
@@ -242,7 +250,8 @@ on-behalf-of: kmanoj845
 - raiser: product-manager
 - blocks: true
 - kind: assumption
-- answer: 
+- answer: B. Accepted risk, judged on test offers as in A, and again on the first 10 offers from real shops once real shops are used, with the same limit of 2 (Owner's replies: "go ahead", then "i am approving sign off", to the coordinator's proposal to adopt every recommendation in decision-table.md as the owner's own answers; this entry was not put to the owner separately.)
+- answered-by: owner
 - round: 1
 - applies-to: 1
 - targets: ASM-06
@@ -268,7 +277,8 @@ on-behalf-of: kmanoj845
 - raiser: product-manager
 - blocks: true
 - kind: assumption
-- answer: 
+- answer: B. Accepted risk, judged on test offers as in A, and again on the first 10 offers from real shops once real shops are used, with the same limit of 2 (Owner's replies: "go ahead", then "i am approving sign off", to the coordinator's proposal to adopt every recommendation in decision-table.md as the owner's own answers; this entry was not put to the owner separately.)
+- answered-by: owner
 - round: 1
 - applies-to: 1
 - targets: ASM-06
@@ -294,7 +304,8 @@ on-behalf-of: kmanoj845
 - raiser: product-manager
 - blocks: true
 - kind: assumption
-- answer: 
+- answer: C. Overridden: decided, without a check, that one test operator is set up in advance outside the product, as the test shop is. The PRD says that no offer can be recorded until that is done (Owner's replies: "go ahead", then "i am approving sign off", to the coordinator's proposal to adopt every recommendation in decision-table.md as the owner's own answers; this entry was not put to the owner separately.)
+- answered-by: owner
 - round: 1
 - applies-to: 1
 - targets: ASM-15
@@ -321,7 +332,8 @@ on-behalf-of: kmanoj845
 - raiser: product-manager
 - blocks: true
 - kind: assumption
-- answer: 
+- answer: C. Overridden: decided, without a check, that one test operator is set up in advance outside the product, as the test shop is. The PRD says that no offer can be recorded until that is done (Owner's replies: "go ahead", then "i am approving sign off", to the coordinator's proposal to adopt every recommendation in decision-table.md as the owner's own answers; this entry was not put to the owner separately.)
+- answered-by: owner
 - round: 1
 - applies-to: 1
 - targets: ASM-15
@@ -348,7 +360,8 @@ on-behalf-of: kmanoj845
 - raiser: product-manager
 - blocks: true
 - kind: problem-evidence
-- answer: 
+- answer: A. Assumed: go on with the problem as stated; frequency and today's workaround are recorded as not known, and the cost as the intake words it (Owner's replies: "go ahead", then "i am approving sign off", to the coordinator's proposal to adopt every recommendation in decision-table.md as the owner's own answers; this entry was not put to the owner separately.)
+- answered-by: owner
 - round: 1
 - applies-to: 1
 - targets: PDC-01
@@ -372,7 +385,8 @@ on-behalf-of: kmanoj845
 - raiser: product-manager
 - blocks: true
 - kind: data-flow
-- answer: 
+- answer: A. Recorded offers only: who recorded each one and when (Owner's replies: "go ahead", then "i am approving sign off", to the coordinator's proposal to adopt every recommendation in decision-table.md as the owner's own answers; this entry was not put to the owner separately.)
+- answered-by: owner
 - round: 1
 - applies-to: 1
 - targets: PDC-25
@@ -396,7 +410,8 @@ on-behalf-of: kmanoj845
 - raiser: product-manager
 - blocks: true
 - kind: data-flow
-- answer: 
+- answer: A. Recorded offers only: who recorded each one and when (Owner's replies: "go ahead", then "i am approving sign off", to the coordinator's proposal to adopt every recommendation in decision-table.md as the owner's own answers; this entry was not put to the owner separately.)
+- answered-by: owner
 - round: 1
 - applies-to: 1
 - targets: PDC-25
@@ -421,7 +436,8 @@ on-behalf-of: kmanoj845
 - raiser: product-manager
 - blocks: true
 - kind: data-flow
-- answer: 
+- answer: A. Test identity only, and a limit: "who" is the one test operator and never a real person's name, and all recorded test offers are removed before real shops are used (Owner's replies: "go ahead", then "i am approving sign off", to the coordinator's proposal to adopt every recommendation in decision-table.md as the owner's own answers; this entry was not put to the owner separately.)
+- answered-by: owner
 - round: 1
 - applies-to: 1
 - targets: R7b, PDC-07
@@ -446,7 +462,8 @@ on-behalf-of: kmanoj845
 - raiser: product-manager
 - blocks: true
 - kind: data-flow
-- answer: 
+- answer: A. Test identity only, and a limit: "who" is the one test operator and never a real person's name, and all recorded test offers are removed before real shops are used (Owner's replies: "go ahead", then "i am approving sign off", to the coordinator's proposal to adopt every recommendation in decision-table.md as the owner's own answers; this entry was not put to the owner separately.)
+- answered-by: owner
 - round: 1
 - applies-to: 1
 - targets: R7b, PDC-07
@@ -471,7 +488,8 @@ on-behalf-of: kmanoj845
 - raiser: product-manager
 - blocks: true
 - kind: assumption
-- answer: 
+- answer: A. Overridden: decided, without a check, that the confirmation is enough for this item's test data only. Whether it is enough in a dispute stays to be settled before real shops are used (Owner's replies: "go ahead", then "i am approving sign off", to the coordinator's proposal to adopt every recommendation in decision-table.md as the owner's own answers; this entry was not put to the owner separately.)
+- answered-by: owner
 - round: 1
 - applies-to: 1
 - targets: ASM-07
@@ -497,7 +515,8 @@ on-behalf-of: kmanoj845
 - raiser: product-manager
 - blocks: true
 - kind: assumption
-- answer: 
+- answer: A. Overridden: decided, without a check, that the confirmation is enough for this item's test data only. Whether it is enough in a dispute stays to be settled before real shops are used (Owner's replies: "go ahead", then "i am approving sign off", to the coordinator's proposal to adopt every recommendation in decision-table.md as the owner's own answers; this entry was not put to the owner separately.)
+- answered-by: owner
 - round: 1
 - applies-to: 1
 - targets: ASM-07
@@ -523,7 +542,8 @@ on-behalf-of: kmanoj845
 - raiser: product-manager
 - blocks: true
 - kind: user-visible
-- answer: 
+- answer: A. Each offer states one of the two, as the shop agrees: while stock lasts, or the item is held in stock until the end date (Owner's replies: "go ahead", then "i am approving sign off", to the coordinator's proposal to adopt every recommendation in decision-table.md as the owner's own answers; this entry was not put to the owner separately.)
+- answered-by: owner
 - round: 1
 - applies-to: 1
 - targets: PDC-09
@@ -548,7 +568,8 @@ on-behalf-of: kmanoj845
 - raiser: product-manager
 - blocks: true
 - kind: success
-- answer: 
+- answer: A. Clear offers: for the first 10 test offers, a person who did not write each one can say, without asking anyone, the shop, items, price or discount, conditions and start and end dates; 10 of 10, checked before the offer-showing item starts, noted in this item's records (Owner's replies: "go ahead", then "i am approving sign off", to the coordinator's proposal to adopt every recommendation in decision-table.md as the owner's own answers; this entry was not put to the owner separately.)
+- answered-by: owner
 - round: 1
 - applies-to: 1
 - targets: PDC-03
@@ -572,7 +593,8 @@ on-behalf-of: kmanoj845
 - raiser: product-manager
 - blocks: true
 - kind: success
-- answer: 
+- answer: A. Add it: the reader must also say which stock promise the offer makes; 10 of 10 stays (Owner's replies: "go ahead", then "i am approving sign off", to the coordinator's proposal to adopt every recommendation in decision-table.md as the owner's own answers; this entry was not put to the owner separately.)
+- answered-by: owner
 - round: 1
 - applies-to: 1
 - targets: PDC-31, PDC-03
@@ -596,7 +618,8 @@ on-behalf-of: kmanoj845
 - raiser: product-manager
 - blocks: true
 - kind: success
-- answer: 
+- answer: A. Add it: the reader must also say which stock promise the offer makes; 10 of 10 stays (Owner's replies: "go ahead", then "i am approving sign off", to the coordinator's proposal to adopt every recommendation in decision-table.md as the owner's own answers; this entry was not put to the owner separately.)
+- answered-by: owner
 - round: 1
 - applies-to: 1
 - targets: PDC-31, PDC-03
@@ -621,7 +644,8 @@ on-behalf-of: kmanoj845
 - raiser: product-manager
 - blocks: true
 - kind: success
-- answer: 
+- answer: A. Fails if 2 or more of the 10 cannot be stated in the parts without changing or leaving out what was agreed; guardrail: no offer is longer than 40 words across all its parts (Owner's replies: "go ahead", then "i am approving sign off", to the coordinator's proposal to adopt every recommendation in decision-table.md as the owner's own answers; this entry was not put to the owner separately.)
+- answered-by: owner
 - round: 1
 - applies-to: 1
 - targets: PDC-12
@@ -646,7 +670,8 @@ on-behalf-of: kmanoj845
 - raiser: product-manager
 - blocks: true
 - kind: assumption
-- answer: 
+- answer: A. Confirmed, all three: the limits were proposed by a bot. They stand as written until the owner keeps or changes each one in the decision packet (Owner's replies: "go ahead", then "i am approving sign off", to the coordinator's proposal to adopt every recommendation in decision-table.md as the owner's own answers; this entry was not put to the owner separately.)
+- answered-by: owner
 - round: 1
 - applies-to: 1
 - targets: ASM-05, ASM-12, ASM-14
@@ -674,7 +699,8 @@ on-behalf-of: kmanoj845
 - raiser: product-manager
 - blocks: true
 - kind: assumption
-- answer: 
+- answer: A. Confirmed, all three: the limits were proposed by a bot. They stand as written until the owner keeps or changes each one in the decision packet (Owner's replies: "go ahead", then "i am approving sign off", to the coordinator's proposal to adopt every recommendation in decision-table.md as the owner's own answers; this entry was not put to the owner separately.)
+- answered-by: owner
 - round: 1
 - applies-to: 1
 - targets: ASM-05, ASM-12, ASM-14
@@ -702,7 +728,8 @@ on-behalf-of: kmanoj845
 - raiser: product-manager
 - blocks: true
 - kind: assumption
-- answer: 
+- answer: A. Accepted risk, all seven: each stays unproven, with the sign already written in the PRD that would show it false, looked for once real shoppers and shops are involved (Owner's replies: "go ahead", then "i am approving sign off", to the coordinator's proposal to adopt every recommendation in decision-table.md as the owner's own answers; this entry was not put to the owner separately.)
+- answered-by: owner
 - round: 1
 - applies-to: 1
 - targets: ASM-04, ASM-08, ASM-10, ASM-11, ASM-13
@@ -729,7 +756,8 @@ on-behalf-of: kmanoj845
 - raiser: product-manager
 - blocks: true
 - kind: assumption
-- answer: 
+- answer: A. Accepted risk, all seven: each stays unproven, with the sign already written in the PRD that would show it false, looked for once real shoppers and shops are involved (Owner's replies: "go ahead", then "i am approving sign off", to the coordinator's proposal to adopt every recommendation in decision-table.md as the owner's own answers; this entry was not put to the owner separately.)
+- answered-by: owner
 - round: 1
 - applies-to: 1
 - targets: ASM-04, ASM-08, ASM-10, ASM-11, ASM-13
@@ -755,7 +783,8 @@ on-behalf-of: kmanoj845
 - raiser: product-manager
 - blocks: true
 - kind: problem-evidence
-- answer: 
+- answer: A. No trigger: go on because this comes first; if nothing ships, the harm is low: shoppers lose nothing they have today, but the local operator cannot create an offer and the later steps have none to work with (Owner's replies: "go ahead", then "i am approving sign off", to the coordinator's proposal to adopt every recommendation in decision-table.md as the owner's own answers; this entry was not put to the owner separately.)
+- answered-by: owner
 - round: 1
 - applies-to: 1
 - targets: PDC-02
@@ -780,7 +809,8 @@ on-behalf-of: kmanoj845
 - raiser: product-manager
 - blocks: true
 - kind: assumption
-- answer: 
+- answer: A. ASM-02 overridden: decided without a check that this item goes first, in the intake's order. ASM-03 confirmed: the rating is a judgement that nobody has measured (Owner's replies: "go ahead", then "i am approving sign off", to the coordinator's proposal to adopt every recommendation in decision-table.md as the owner's own answers; this entry was not put to the owner separately.)
+- answered-by: owner
 - round: 1
 - applies-to: 1
 - targets: ASM-02, ASM-03
@@ -808,7 +838,8 @@ on-behalf-of: kmanoj845
 - raiser: product-manager
 - blocks: true
 - kind: assumption
-- answer: 
+- answer: A. ASM-02 overridden: decided without a check that this item goes first, in the intake's order. ASM-03 confirmed: the rating is a judgement that nobody has measured (Owner's replies: "go ahead", then "i am approving sign off", to the coordinator's proposal to adopt every recommendation in decision-table.md as the owner's own answers; this entry was not put to the owner separately.)
+- answered-by: owner
 - round: 1
 - applies-to: 1
 - targets: ASM-02, ASM-03
@@ -836,7 +867,8 @@ on-behalf-of: kmanoj845
 - raiser: product-manager
 - blocks: true
 - kind: domain-state
-- answer: 
+- answer: A. By its dates an offer is not started, running or ended, and nobody moves it by hand; an offer whose end date is before its start date, or already past, is not recorded (Owner's replies: "go ahead", then "i am approving sign off", to the coordinator's proposal to adopt every recommendation in decision-table.md as the owner's own answers; this entry was not put to the owner separately.)
+- answered-by: owner
 - round: 1
 - applies-to: 1
 - targets: PDC-10, PDC-11
@@ -860,7 +892,8 @@ on-behalf-of: kmanoj845
 - raiser: product-manager
 - blocks: true
 - kind: domain-state
-- answer: 
+- answer: A. The local date where the shop is (Owner's replies: "go ahead", then "i am approving sign off", to the coordinator's proposal to adopt every recommendation in decision-table.md as the owner's own answers; this entry was not put to the owner separately.)
+- answered-by: owner
 - round: 1
 - applies-to: 1
 - targets: PDC-27
@@ -884,7 +917,8 @@ on-behalf-of: kmanoj845
 - raiser: product-manager
 - blocks: true
 - kind: domain-state
-- answer: 
+- answer: A. The local date where the shop is (Owner's replies: "go ahead", then "i am approving sign off", to the coordinator's proposal to adopt every recommendation in decision-table.md as the owner's own answers; this entry was not put to the owner separately.)
+- answered-by: owner
 - round: 1
 - applies-to: 1
 - targets: PDC-27
@@ -908,7 +942,8 @@ on-behalf-of: kmanoj845
 - raiser: product-manager
 - blocks: true
 - kind: data-flow
-- answer: 
+- answer: A. Keep the offer, the operator's confirmation that the shop agreed, and who recorded it and when (Owner's replies: "go ahead", then "i am approving sign off", to the coordinator's proposal to adopt every recommendation in decision-table.md as the owner's own answers; this entry was not put to the owner separately.)
+- answered-by: owner
 - round: 1
 - applies-to: 1
 - targets: PDC-07
@@ -932,7 +967,8 @@ on-behalf-of: kmanoj845
 - raiser: product-manager
 - blocks: true
 - kind: data-flow
-- answer: 
+- answer: A. Keep the copies of the 10 offers and what the reader said in this item's records, seen by the reader and whoever has access to those records (Owner's replies: "go ahead", then "i am approving sign off", to the coordinator's proposal to adopt every recommendation in decision-table.md as the owner's own answers; this entry was not put to the owner separately.)
+- answered-by: owner
 - round: 1
 - applies-to: 1
 - targets: PDC-13
@@ -956,7 +992,8 @@ on-behalf-of: kmanoj845
 - raiser: product-manager
 - blocks: true
 - kind: data-flow
-- answer: 
+- answer: A. Kept as plain text exactly as stated and never acted on as an instruction. A date that is not a real date counts as not stated, so the offer is refused and the date is named as missing (Owner's replies: "go ahead", then "i am approving sign off", to the coordinator's proposal to adopt every recommendation in decision-table.md as the owner's own answers; this entry was not put to the owner separately.)
+- answered-by: owner
 - round: 1
 - applies-to: 1
 - targets: PDC-26
@@ -980,7 +1017,8 @@ on-behalf-of: kmanoj845
 - raiser: product-manager
 - blocks: true
 - kind: data-flow
-- answer: 
+- answer: A. Kept as plain text exactly as stated and never acted on as an instruction. A date that is not a real date counts as not stated, so the offer is refused and the date is named as missing (Owner's replies: "go ahead", then "i am approving sign off", to the coordinator's proposal to adopt every recommendation in decision-table.md as the owner's own answers; this entry was not put to the owner separately.)
+- answered-by: owner
 - round: 1
 - applies-to: 1
 - targets: PDC-26
@@ -1004,7 +1042,8 @@ on-behalf-of: kmanoj845
 - raiser: product-manager
 - blocks: true
 - kind: user-visible
-- answer: 
+- answer: A. The shop is a required part. If it is not stated, nothing is recorded and MSG-02 (message: not recorded, names each missing part) names it. If the product does not know the shop, nothing is recorded and the operator is told so, and told to state a shop the product knows (Owner's replies: "go ahead", then "i am approving sign off", to the coordinator's proposal to adopt every recommendation in decision-table.md as the owner's own answers; this entry was not put to the owner separately.)
+- answered-by: owner
 - round: 1
 - applies-to: 1
 - targets: R4, R9
@@ -1028,7 +1067,8 @@ on-behalf-of: kmanoj845
 - raiser: product-manager
 - blocks: true
 - kind: user-visible
-- answer: 
+- answer: A. The shop is a required part. If it is not stated, nothing is recorded and MSG-02 (message: not recorded, names each missing part) names it. If the product does not know the shop, nothing is recorded and the operator is told so, and told to state a shop the product knows (Owner's replies: "go ahead", then "i am approving sign off", to the coordinator's proposal to adopt every recommendation in decision-table.md as the owner's own answers; this entry was not put to the owner separately.)
+- answered-by: owner
 - round: 1
 - applies-to: 1
 - targets: R4, R9
@@ -1052,7 +1092,8 @@ on-behalf-of: kmanoj845
 - raiser: product-manager
 - blocks: true
 - kind: user-visible
-- answer: 
+- answer: A. The operator says so explicitly, for example "no other conditions"; the conditions part is never left empty (Owner's replies: "go ahead", then "i am approving sign off", to the coordinator's proposal to adopt every recommendation in decision-table.md as the owner's own answers; this entry was not put to the owner separately.)
+- answered-by: owner
 - round: 1
 - applies-to: 1
 - targets: PDC-08
@@ -1076,7 +1117,8 @@ on-behalf-of: kmanoj845
 - raiser: product-manager
 - blocks: true
 - kind: user-visible
-- answer: 
+- answer: A. Not refused: the offer is recorded, and the 40 words are only counted in the check of the first 10 test offers (Owner's replies: "go ahead", then "i am approving sign off", to the coordinator's proposal to adopt every recommendation in decision-table.md as the owner's own answers; this entry was not put to the owner separately.)
+- answered-by: owner
 - round: 1
 - applies-to: 1
 - targets: PDC-22
@@ -1100,7 +1142,8 @@ on-behalf-of: kmanoj845
 - raiser: product-manager
 - blocks: true
 - kind: user-visible
-- answer: 
+- answer: A. Not refused: the offer is recorded, and the 40 words are only counted in the check of the first 10 test offers (Owner's replies: "go ahead", then "i am approving sign off", to the coordinator's proposal to adopt every recommendation in decision-table.md as the owner's own answers; this entry was not put to the owner separately.)
+- answered-by: owner
 - round: 1
 - applies-to: 1
 - targets: PDC-22
@@ -1124,7 +1167,8 @@ on-behalf-of: kmanoj845
 - raiser: product-manager
 - blocks: true
 - kind: user-visible
-- answer: 
+- answer: A. Recorded as a separate offer, with its own agreement confirmation, who and when (Owner's replies: "go ahead", then "i am approving sign off", to the coordinator's proposal to adopt every recommendation in decision-table.md as the owner's own answers; this entry was not put to the owner separately.)
+- answered-by: owner
 - round: 1
 - applies-to: 1
 - targets: PDC-23
@@ -1148,7 +1192,8 @@ on-behalf-of: kmanoj845
 - raiser: product-manager
 - blocks: true
 - kind: user-visible
-- answer: 
+- answer: A. Recorded as a separate offer, with its own agreement confirmation, who and when (Owner's replies: "go ahead", then "i am approving sign off", to the coordinator's proposal to adopt every recommendation in decision-table.md as the owner's own answers; this entry was not put to the owner separately.)
+- answered-by: owner
 - round: 1
 - applies-to: 1
 - targets: PDC-23
@@ -1172,7 +1217,8 @@ on-behalf-of: kmanoj845
 - raiser: product-manager
 - blocks: true
 - kind: user-visible
-- answer: 
+- answer: A. 10 seconds (Owner's replies: "go ahead", then "i am approving sign off", to the coordinator's proposal to adopt every recommendation in decision-table.md as the owner's own answers; this entry was not put to the owner separately.)
+- answered-by: owner
 - round: 1
 - applies-to: 1
 - targets: PDC-24
@@ -1196,7 +1242,8 @@ on-behalf-of: kmanoj845
 - raiser: product-manager
 - blocks: true
 - kind: user-visible
-- answer: 
+- answer: A. 10 seconds (Owner's replies: "go ahead", then "i am approving sign off", to the coordinator's proposal to adopt every recommendation in decision-table.md as the owner's own answers; this entry was not put to the owner separately.)
+- answered-by: owner
 - round: 1
 - applies-to: 1
 - targets: PDC-24
@@ -1220,7 +1267,8 @@ on-behalf-of: kmanoj845
 - raiser: resolve-decisions
 - blocks: true
 - kind: user-visible
-- answer: 
+- answer: A. Add the rule: a confirmation counts only for the parts as they stand when it is given; if a part changes, the operator confirms again before the offer is recorded (Owner's replies: "go ahead", then "i am approving sign off", to the coordinator's proposal to adopt every recommendation in decision-table.md as the owner's own answers; this entry was not put to the owner separately.)
+- answered-by: owner
 - round: 2
 - applies-to: 1
 - from: review unowned-con Q18-A
@@ -1242,7 +1290,8 @@ on-behalf-of: kmanoj845
 - raiser: resolve-decisions
 - blocks: true
 - kind: success
-- answer: 
+- answer: A. Keep the 40-word guardrail and add one: no test offer states an agreed term changed or left out, 0 of the first 10, comparing the copy kept outside the product with terms written down before stating (Owner's replies: "go ahead", then "i am approving sign off", to the coordinator's proposal to adopt every recommendation in decision-table.md as the owner's own answers; this entry was not put to the owner separately.)
+- answered-by: owner
 - round: 2
 - applies-to: 1
 - from: review guardrail-fit success

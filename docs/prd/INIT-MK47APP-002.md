@@ -1471,6 +1471,25 @@ None. The seven found while drafting were settled in readiness (PDC-14 and PDC-2
     "chosen_n": 1,
     "why": "A. Candidate 1 is promoted to the live PRD. It is the only candidate: the red team recorded no rival, and readiness round 4 found no failing row. This keeps the part-by-part shape (PDC-06). ASM-06 stays an accepted, unchecked risk with its limit of 2 in 10; promotion does not confirm it. Known gap, to keep visible for the owner: the PRD does not say in so many words that changing a part after the shop's agreement is confirmed means confirming again. The acting reading is that it does, because REQ-07 refuses an offer when the operator has not confirmed that the shop agreed 'to it', and a changed offer is not the one that was confirmed. The owner should confirm this reading, or have the rule added, before the PRD is signed. Promotion is not the owner's approval, and it settles none of the points left to the owner."
   },
+  "review": {
+   "cycle": 2,
+   "status": "resolved",
+   "entries": [
+    {
+     "q": "Q48",
+     "from": "review unowned-con Q18-A",
+     "answer": "A. Add the rule: a confirmation counts only for the parts as they stand when it is given; if a part changes, the operator confirms again before the offer is recorded (Owner's replies: \"go ahead\", then \"i am approving sign off\", to the coordinator's proposal to adopt every recommendation in decision-table.md as the owner's own answers; this entry was not put to the owner separately.)"
+    },
+    {
+     "q": "Q49",
+     "from": "review guardrail-fit success",
+     "answer": "A. Keep the 40-word guardrail and add one: no test offer states an agreed term changed or left out, 0 of the first 10, comparing the copy kept outside the product with terms written down before stating (Owner's replies: \"go ahead\", then \"i am approving sign off\", to the coordinator's proposal to adopt every recommendation in decision-table.md as the owner's own answers; this entry was not put to the owner separately.)"
+    }
+   ],
+   "comments": [
+    "The owner adopted all recommendations in decision-table.md by replying 'go ahead' and then 'i am approving sign off'. The 49 entries were not put to the owner one at a time, which the skill asks for."
+   ]
+  },
   "handoff": {
     "stage": "write-prd",
     "outcome": "promoted"
