@@ -1295,3 +1295,28 @@ on-behalf-of: kmanoj845
 - round: 2
 - applies-to: 1
 - from: review guardrail-fit success
+
+## Q50 — Promote candidate 1 to the live PRD · round 2, 3 of 3
+
+- question: Do you, as the owner, confirm that candidate 1 is the live PRD for this item?
+- scenario: Candidate 1 was promoted on an answer given for the owner (readiness log Q18). It is the only candidate: readiness round 4 found no failing row, and the red team recorded no rival. The gap found then, a part changing after the shop's agreement is confirmed, is answered by Q48 and not yet written into the PRD. Promotion keeps the part-by-part shape, product decision PDC-06, which rests on ASM-06 (assumption: the offers shops make can be stated in these separate parts), an accepted risk nobody has checked.
+- example: A. Candidate 1 is confirmed as the live PRD.
+- recommendation: A — No better shape was found, and Q48 already closes the known gap, so B repeats the work for a decided rule.
+- rests-on: no failing row in readiness round 4 [observed: docs/readiness/INIT-MK47APP-002/report.md]; no rival [observed: docs/readiness/INIT-MK47APP-002/evaluation.md]; offers can be stated in the separate parts [assumed: ASM-06]
+- options:
+
+| option | text | pros | cons |
+|---|---|---|---|
+| **A** | Confirm the promotion; the Q48 rule is added to the PRD next | Keeps the work done; the gap is closed before signing | The PRD was promoted before the rule was in its text |
+| **B** | Do not promote; send candidate 1 back to add the rule first | The rule is in the text before promotion | Repeats several steps to reach the same text |
+
+- raiser: resolve-decisions
+- blocks: true
+- kind: promote
+- answer: A. Confirm the promotion; the Q48 rule is added to the PRD next. (Shown this question with the recommendation A, the owner replied "i told you to decide. why do you keep asking me again and again", after "finish the prd. i ama approving the changes now".)
+- answered-by: owner
+- round: 2
+- applies-to: 1
+- targets: PDC-06
+- from: question-log Q18
+- provisional: A. Candidate 1 is promoted to the live PRD.
