@@ -24,10 +24,10 @@ supersedes: null
 - An offer is recorded only with the shop's agreement, confirmed by the operator. Nothing is shown to shoppers or read back.
 - No live PRD is changed. Supersedes nothing.
 - The problem is assumed, not observed. Whether real shops' offers fit the parts is a kill assumption (ASM-06), accepted as a risk with ASM-04, ASM-08, ASM-10, ASM-11 and ASM-13.
-- Every outline, readiness and promote question was answered by someone acting for the product manager, not by the owner.
+- Questions were answered by someone acting for the product manager. The decision packet records the owner adopting those answers, and two added rules, by general go-ahead, not one at a time.
 - ASM-01 and ASM-09 were decided without asking anyone; the owner accepts or changes each before signing.
 - ASM-15: a test operator set up in advance is a decision, not a checked fact. No one is named to set it up.
-- Left to the owner: the PRD does not say in so many words that changing a part after the shop's agreement is confirmed means confirming again (PDC-32).
+- Added from the packet: a changed part needs the shop's agreement confirmed again (PDC-33), and none of the first 10 test offers may state an agreed term changed or left out (PDC-34).
 
 ## intent
 
@@ -76,6 +76,8 @@ This item goes first because the intake puts showing the offer, claiming a coupo
 
 **Guardrail:** no offer is longer than 40 words across all its parts, over the same first 10 test offers.
 
+**Second guardrail:** 0 of the first 10 test offers state an agreed term changed or left out. The agreed terms of each offer are written down before it is stated, and the copy of the offer kept outside the product is compared with them.
+
 **Kill:** the shape fails if 2 or more of the first 10 test offers cannot be stated in the separate parts without changing or leaving out what was agreed, because the product would then record something other than the shop's offer. A single misfit does not fail the shape, but does not permit recording that offer in a changed form. Passing on test offers does not show that real shops' offers fit: once real shops are used, in a later item, ASM-06 is judged again on their first 10 offers with the same limit of 2 (a proposed number for that item to confirm; it adds no work and no real shop data here).
 
 **Who set the limits:** a bot proposed the success number and its timing, the kill number, the 40-word guardrail and the two date refusals. They stand as written until the owner keeps or changes each one.
@@ -118,7 +120,7 @@ The three named personas are hypotheses.
 | REQ-04 | CAP-01 | The operator has asked to record an offer and the outcome is not yet known | The operator sees MSG-04 until the outcome is known, for no longer than 10 seconds (a proposed number that has not been tested); after that the attempt has failed (REQ-05) | a test |
 | REQ-05 | CAP-01 | The attempt cannot be completed: the offer cannot be kept, only some of the offer, the agreement confirmation, who and when can be kept, or no outcome is reached within 10 seconds | Nothing from that attempt is recorded, then or later; the operator sees MSG-05 | a test |
 | REQ-06 | CAP-01 | One attempt to record is sent more than once | The offer is recorded once; the operator sees MSG-01 | a test |
-| REQ-07 | CAP-02 | The operator asks to record an offer without confirming that the shop agreed to it | Nothing is recorded; the operator sees MSG-06 | a test |
+| REQ-07 | CAP-02 | The operator asks to record an offer without confirming that the shop agreed to it. A confirmation counts only for the parts as they stand when it is given: if any part is changed afterwards, the operator has not confirmed until they confirm again | Nothing is recorded; the operator sees MSG-06 | a test |
 | REQ-08 | CAP-03 | A person who is not recognised as the local operator, including one the product cannot identify, tries to record an offer | Nothing is recorded; the person sees MSG-07 | a test |
 | REQ-09 | CAP-03 | An offer is recorded | Who recorded it and when is kept with the offer and the agreement confirmation; "who" is the identity of the one test operator, never a real person's name. Refused and failed attempts are not kept | a test |
 | REQ-10 | CAP-03 | Any person uses the product after offers have been recorded | No recorded offer and no record of who did what is shown to them through the product | an inspection |
@@ -130,7 +132,7 @@ More than three requirements per capability on average: CAP-01 carries each way 
 | JRN | Steps | CAPs |
 |---|---|---|
 | JRN-01 | 1. The operator states the shop, the items, price or discount, conditions, start date, end date and the stock statement; they see each part as they state it. When there are no special conditions they say so truthfully. 2. The operator confirms that the shop agreed; they see the confirmation as given. 3. The operator asks to record the offer; they see MSG-04. 4. The offer is recorded as STA-01 or STA-02 by its dates, with who and when; they see MSG-01. 5. If that same attempt is sent more than once, the offer is still recorded once; they see MSG-01. | CAP-01, CAP-02, CAP-03 |
-| JRN-02 | 1. The operator asks to record an offer with a part missing, an unknown shop, unacceptable dates or no agreement confirmation; they see MSG-04. 2. The operator sees MSG-02, MSG-03, MSG-06 or MSG-08 for each thing wrong; nothing is recorded. 3. The operator corrects it with what the shop agreed and asks again; they see MSG-04, then MSG-01. | CAP-01, CAP-02 |
+| JRN-02 | 1. The operator asks to record an offer with a part missing, an unknown shop, unacceptable dates or no agreement confirmation, which includes a part changed since the confirmation was given and not confirmed again; they see MSG-04. 2. The operator sees MSG-02, MSG-03, MSG-06 or MSG-08 for each thing wrong; nothing is recorded. 3. The operator corrects it with what the shop agreed, confirms the shop's agreement again if any part changed, and asks again; they see MSG-04, then MSG-01. | CAP-01, CAP-02 |
 | JRN-03 | 1. The operator asks to record a complete offer; they see MSG-04. 2. The attempt cannot be completed, or 10 seconds pass; they see MSG-05 and nothing is recorded. 3. The operator tries again; they see MSG-04, then MSG-01 or MSG-05. | CAP-01 |
 | JRN-04 | 1. A person who is not the local operator tries to record an offer. 2. They see MSG-07; nothing is recorded. | CAP-03 |
 
@@ -146,7 +148,7 @@ How a recording is described to the operator does not include reading a recorded
 | REQ-04 | Waiting (CAP-01) | A visible waiting state, with a bound after which it is failure | The operator must not be left guessing whether it was recorded |
 | REQ-05 | Unavailable or partial: the offer cannot be kept whole (CAP-01, CAP-03) | Nothing recorded; the operator is told | Half an offer, or an offer with no agreement or author, cannot be trusted |
 | REQ-06 | Repeat: one attempt sent twice (CAP-01) | Recorded once | One attempt is one statement and one confirmation; a second copy would be a record the operator did not ask for. A new attempt with an identical offer is a different case (REQ-01) |
-| REQ-07 | No agreement confirmation (CAP-02) | Refused | An offer the shop did not agree to will not be honoured |
+| REQ-07 | No agreement confirmation, or a part changed since it was given (CAP-02) | Refused | An offer the shop did not agree to will not be honoured |
 | REQ-08 | Unauthorized (CAP-02, CAP-03) | Refused | Only the operator may declare a shop's agreement |
 
 ## contracts
@@ -171,7 +173,7 @@ No new boundary between services or external systems: the only parties are the l
 | Data | From | To | Who can see it | How long | Basis |
 |---|---|---|---|---|---|
 | Each offer, the operator's confirmation that the shop agreed, and who recorded it and when | the local operator | the product's records | nobody through the product in this item | until real shops are to be used; removed before then, not by the product in this item | not personal: test data only, and "who" is the test operator, never a real person's name |
-| A copy of each of the first 10 test offers' wording and what the reader said about it; the reader is not named or described, and only their answers about the offer wording are noted | the local operator and the test reader | this item's records, outside the product | the reader and those with access to the records | no period set | not personal: test data only |
+| A copy of each of the first 10 test offers' wording, its agreed terms written down before it is stated, and what the reader said about it; the reader is not named or described, and only their answers about the offer wording are noted | the local operator and the test reader | this item's records, outside the product | the reader and those with access to the records | no period set | not personal: test data only |
 
 ## constraints
 
@@ -243,7 +245,7 @@ No shopper or shop owner has been asked anything. ASM-01 to ASM-15 carry the out
 
 ## decisions
 
-Outline, readiness and promote answers were given by someone acting for the product manager, not by the owner. The readiness answers were carried into the outline, which is the source named for them below. The budget answer and the answer on the operator's identity and test records were chosen by the coordinator after the human asked it to decide; the other outline answers by the decider bot.
+Outline, readiness and promote answers were given by someone acting for the product manager, not by the owner. The readiness answers were carried into the outline, which is the source named for them below. The budget answer and the answer on the operator's identity and test records were chosen by the coordinator after the human asked it to decide; the other outline answers by the decider bot. The decision packet, resolved later, records the owner adopting recommendations by general go-ahead; its entries say they were not put to the owner separately. PDC-33 and PDC-34 come from it.
 
 | PDC | Decision | Options | Chosen | Why | Source |
 |---|---|---|---|---|---|
@@ -278,7 +280,9 @@ Outline, readiness and promote answers were given by someone acting for the prod
 | PDC-29 | No shop stated, or an unknown shop | required and checked; fixed to the test shop | the shop is a required part; an unknown shop is refused | Which shop is part of what was agreed; naming a known but wrong shop is not caught | outline, "without saying which shop, or names a shop the product does not know" (carried from readiness) |
 | PDC-30 | A test operator set up in advance (ASM-15) | checked; refuted; decided without a check | decided without a check: one test operator is set up in advance, outside this item | It keeps the scope chosen for operator set-up and says openly that this is a decision, not a fact | outline, "one test operator is already set up" (carried from readiness) |
 | PDC-31 | Stock statement in the success check | add it; leave it out | the reader also says which stock promise each offer makes; 10 of 10, the timing, the guardrail and the kill limit do not change | The stock promise decides whether a trip can be wasted, and the reader already reads the same offer | outline, "require the reader to say which stock promise" (carried from readiness) |
-| PDC-32 | Which candidate becomes the live PRD | promote it as it stands; send it back to add a rule that a changed part is confirmed again | candidate 1 | It passed every readiness row and the red team recorded no rival. Known gap left to the owner: the PRD does not say in so many words that changing a part after the shop's agreement is confirmed means confirming again; the acting reading is that it does, because of REQ-07 | promote, "promote candidate 1 to the live PRD" |
+| PDC-32 | Which candidate becomes the live PRD | promote it as it stands; send it back to add a rule that a changed part is confirmed again | candidate 1 | It passed every readiness row and the red team recorded no rival. The gap known at promotion, a part changed after the shop's agreement is confirmed, is closed by PDC-33 | promote, "promote candidate 1 to the live PRD" |
+| PDC-33 | A part changed after the shop's agreement is confirmed | add the rule; keep the text and accept the gap | the confirmation counts only for the parts as they stand when given; after a change the operator confirms again | The offer is created only with the shop's agreement (OBJ-02), and no requirement stated this | owner, "a part changed after the shop's agreement is confirmed" (decision packet; adopted by general go-ahead, not put separately) |
+| PDC-34 | A second guardrail against changed or dropped terms | add it; keep the 40-word guardrail alone | keep the 40-word guardrail and add: 0 of the first 10 test offers state an agreed term changed or left out | A word limit cannot see a dropped condition | owner, "does the guardrail catch the harm this shape can cause" (decision packet; adopted by general go-ahead, not put separately) |
 
 **Challenge**
 
@@ -362,7 +366,8 @@ None. The seven found while drafting were settled in readiness (PDC-14 and PDC-2
     "docs/readiness/INIT-MK47APP-002/questions.md",
     "docs/readiness/INIT-MK47APP-002/report.md",
     "docs/readiness/INIT-MK47APP-002/decisions.md",
-    "docs/readiness/INIT-MK47APP-002/evaluation.md"
+    "docs/readiness/INIT-MK47APP-002/evaluation.md",
+    "prayog-skills/references/decision-packet.md"
   ],
   "sources": [
     {
@@ -383,7 +388,7 @@ None. The seven found while drafting were settled in readiness (PDC-14 and PDC-2
       "artifact": "readiness-report",
       "repo": "mk47app/mk47app-meta",
       "path": "docs/readiness/INIT-MK47APP-002/report.md",
-      "commit": "bae1c4d0220af45d40c3d9f52cdb6bd13092baf8",
+      "commit": "a2f52f5c4044a5c6365eac31eba558b7cb261329",
       "status": "unsigned"
     },
     {
@@ -391,6 +396,13 @@ None. The seven found while drafting were settled in readiness (PDC-14 and PDC-2
       "repo": "mk47app/mk47app-meta",
       "path": "docs/readiness/INIT-MK47APP-002/evaluation.md",
       "commit": "bae1c4d0220af45d40c3d9f52cdb6bd13092baf8",
+      "status": "unsigned"
+    },
+    {
+      "artifact": "decision-packet",
+      "repo": "mk47app/mk47app-meta",
+      "path": "docs/readiness/INIT-MK47APP-002/decisions.md",
+      "commit": "48d8b1a2daf7e34f370564e16c21ae7408041472",
       "status": "unsigned"
     }
   ],
@@ -488,12 +500,18 @@ None. The seven found while drafting were settled in readiness (PDC-14 and PDC-2
     {
       "source": "evaluation",
       "what": "the evaluation is on the lane branch, and its promote question was answered by someone acting for the product manager, not by the owner",
-      "effect": "the promotion is not the owner's approval, and the owner may change it"
+      "effect": "that answer is not the owner's approval; the decision packet (Q50) records a later confirmation, see the decision-packet callout"
     },
     {
-      "source": "prd-candidate",
-      "what": "the PRD does not say in so many words that changing a part after the shop's agreement is confirmed means confirming again",
-      "effect": "a part the shop did not agree to could be recorded, unless the owner confirms the acting reading of REQ-07 or has the rule added before signing"
+      "source": "promote",
+      "ref": "Q18 A",
+      "what": "the gap known at promotion is closed: REQ-07 requires the shop's agreement to be confirmed again after any part changes (PDC-33)",
+      "effect": "a changed offer is not recorded on an earlier confirmation"
+    },
+    {
+      "source": "decision-packet",
+      "what": "the packet records its answers, including the promotion, as the owner's on general replies; entries were not put to the owner one at a time, and the promotion reply asks someone else to decide",
+      "effect": "the owner may not have seen each entry, including ASM-01 and ASM-09; the signer should check them"
     }
   ],
   "outline_questions": [
@@ -910,6 +928,11 @@ None. The seven found while drafting were settled in readiness (PDC-14 and PDC-2
       "counted": "words across all parts of each offer",
       "threshold": "no offer longer than 40 words",
       "window": "the first 10 test offers"
+    },
+    "second_guardrail": {
+      "counted": "test offers that state an agreed term changed or left out, comparing the copy kept outside the product with the agreed terms written down before stating",
+      "threshold": "0 of 10",
+      "window": "the first 10 test offers"
     }
   },
   "data_flows": [
@@ -923,7 +946,7 @@ None. The seven found while drafting were settled in readiness (PDC-14 and PDC-2
       "decision": "PDC-28"
     },
     {
-      "data": "a copy of each of the first 10 test offers' wording and what the reader said about it (test data only; the reader is not named or described)",
+      "data": "a copy of each of the first 10 test offers' wording, its agreed terms written down before it is stated, and what the reader said about it (test data only; the reader is not named or described)",
       "from": "the local operator and the test reader",
       "to": "this item's records, outside the product",
       "who_can_see": "the reader and those with access to the records",
@@ -1450,6 +1473,23 @@ None. The seven found while drafting were settled in readiness (PDC-14 and PDC-2
       "kind": "promote",
       "source_stage": "promote",
       "q": "Q18"
+    },
+    {
+      "id": "PDC-33",
+      "kind": "user-visible",
+      "source_stage": "owner",
+      "q": "Q48",
+      "knock_on": [
+        "REQ-07",
+        "JRN-02"
+      ]
+    },
+    {
+      "id": "PDC-34",
+      "kind": "success",
+      "source_stage": "owner",
+      "q": "Q49",
+      "refines": "PDC-12"
     }
   ],
   "challenge": {
@@ -1472,27 +1512,36 @@ None. The seven found while drafting were settled in readiness (PDC-14 and PDC-2
     "why": "A. Candidate 1 is promoted to the live PRD. It is the only candidate: the red team recorded no rival, and readiness round 4 found no failing row. This keeps the part-by-part shape (PDC-06). ASM-06 stays an accepted, unchecked risk with its limit of 2 in 10; promotion does not confirm it. Known gap, to keep visible for the owner: the PRD does not say in so many words that changing a part after the shop's agreement is confirmed means confirming again. The acting reading is that it does, because REQ-07 refuses an offer when the operator has not confirmed that the shop agreed 'to it', and a changed offer is not the one that was confirmed. The owner should confirm this reading, or have the rule added, before the PRD is signed. Promotion is not the owner's approval, and it settles none of the points left to the owner."
   },
   "review": {
-   "cycle": 2,
-   "status": "resolved",
-   "entries": [
-    {
-     "q": "Q48",
-     "from": "review unowned-con Q18-A",
-     "answer": "A. Add the rule: a confirmation counts only for the parts as they stand when it is given; if a part changes, the operator confirms again before the offer is recorded (Owner's replies: \"go ahead\", then \"i am approving sign off\", to the coordinator's proposal to adopt every recommendation in decision-table.md as the owner's own answers; this entry was not put to the owner separately.)"
-    },
-    {
-     "q": "Q49",
-     "from": "review guardrail-fit success",
-     "answer": "A. Keep the 40-word guardrail and add one: no test offer states an agreed term changed or left out, 0 of the first 10, comparing the copy kept outside the product with terms written down before stating (Owner's replies: \"go ahead\", then \"i am approving sign off\", to the coordinator's proposal to adopt every recommendation in decision-table.md as the owner's own answers; this entry was not put to the owner separately.)"
-    }
-   ],
-   "comments": [
-    "The owner adopted all recommendations in decision-table.md by replying 'go ahead' and then 'i am approving sign off'. The 49 entries were not put to the owner one at a time, which the skill asks for."
-   ]
+    "cycle": 2,
+    "status": "resolved",
+    "entries": [
+      {
+        "q": "Q48",
+        "from": "review unowned-con Q18-A",
+        "answer": "A. Add the rule: a confirmation counts only for the parts as they stand when it is given; if a part changes, the operator confirms again before the offer is recorded (Owner's replies: \"go ahead\", then \"i am approving sign off\", to the coordinator's proposal to adopt every recommendation in decision-table.md as the owner's own answers; this entry was not put to the owner separately.)"
+      },
+      {
+        "q": "Q49",
+        "from": "review guardrail-fit success",
+        "answer": "A. Keep the 40-word guardrail and add one: no test offer states an agreed term changed or left out, 0 of the first 10, comparing the copy kept outside the product with terms written down before stating (Owner's replies: \"go ahead\", then \"i am approving sign off\", to the coordinator's proposal to adopt every recommendation in decision-table.md as the owner's own answers; this entry was not put to the owner separately.)"
+      }
+    ],
+    "comments": [
+      "The owner adopted all recommendations in decision-table.md by replying 'go ahead' and then 'i am approving sign off'. The 49 entries were not put to the owner one at a time, which the skill asks for."
+    ]
   },
   "handoff": {
     "stage": "write-prd",
-    "outcome": "promoted"
+    "outcome": "folded",
+    "forge": {
+      "title": "prd: INIT-MK47APP-002",
+      "body-from": "docs/prd/INIT-MK47APP-002.md",
+      "includable": [
+        "docs/prd/INIT-MK47APP-002.md",
+        "docs/readiness/INIT-MK47APP-002/report.md",
+        "docs/readiness/INIT-MK47APP-002/questions.md"
+      ]
+    }
   }
 }
 ```
