@@ -14,11 +14,11 @@ contributors: none
 model: claude-opus-5-6
 ---
 
-# Readiness — INIT-MK47APP-002, candidate 1, round 2
+# Readiness — INIT-MK47APP-002, candidate 1, round 3
 
 ## impact
 
-Handover **yes**. Next step: **handover**. No row fails. One answer from this round, Q16, still has to be written into the PRD at promote.
+Handover **no**. Next step: **reshape**. One row fails, R15. The answer to Q17 added the stock statement to the success check. The outline decided that check and still has the old wording, so the outline has to be amended first. Nothing in the candidate itself is wrong.
 
 ## grounding
 
@@ -26,30 +26,24 @@ Catalogue only; nothing here is mapped to code.
 
 - `mk47app-console` ("Operator and admin web console") and `mk47app-api` (the backend) might care about CAP-01 to CAP-03. The impact map decides.
 - The catalogue does not name offer records among the backend's subjects.
-- No live PRD exists, and no other candidate is in flight.
+- No live PRD exists. No other item has a candidate in flight.
 
 ## questions
 
-One question was asked this round, and it was answered `acting`. The 15 answers from round 1 are all in the candidate as PDC-14 to PDC-29. The owner has answered none of the 16. The log is `questions.md`.
+No question was asked this round. The candidate carries the answers to Q16 (PDC-30) and Q17 (PDC-31). All 17 answers in `questions.md` were given by someone acting for the owner.
 
-| Question | Answer | What it changes |
-|---|---|---|
-| Q16 | One test operator is set up in advance, outside this item. This is a decision, not a checked fact | ASM-15 is overridden; constraints, summary and "To settle beyond this item" |
+**Log correction.** Q17 was recorded without naming the outline question it changes. This round added `supersedes: outline Q3` to it. Its question, options and answer are unchanged.
 
 **For the owner**
 
-- **Who sets up the test operator, and by when?** No one is named. Until it is done, every attempt to record an offer is refused with MSG-07.
-- ASM-06, the kill assumption, is a risk accepted by a bot.
-- ASM-01 (the whole reason for the item) and ASM-09 were closed without asking anyone. Accept or change each one separately before signing.
-- A bot proposed the success, failure and length limits, and the same bot confirmed where they came from (PDC-17).
+- Q17 changed what the success check counts. It is not in `decisions.md` yet; it goes there when the paper next hands over.
+- No one is named to set up the test operator (ASM-15), to read the test offers, or to remove them before real shops are used.
+- ASM-06, the kill assumption, is a risk accepted by a bot. ASM-01 and ASM-09 were decided without asking anyone.
 - Whether refused and failed attempts must be traced is a security and privacy decision for the human (PDC-25).
-- No one is named to remove the test offers before real shops are used (PDC-28).
-
-Every answer given for the owner is in `decisions.md`.
 
 ## eval
 
-`prayog lint prd` on the candidate: clean. R8 is scored with the Q16 answer as settled.
+`prayog lint prd` on candidate 1: clean. Rows whose text did not change since round 2 keep their verdict.
 
 | Row | Verdict | Id and quote |
 |---|---|---|
@@ -57,19 +51,19 @@ Every answer given for the owner is in `decisions.md`.
 | R2 | PASS | CAP-01 has REQ-01 to REQ-06 and REQ-11, CAP-02 has REQ-07, CAP-03 has REQ-08 to REQ-10; every REQ cites a CAP |
 | R3 | PASS | REQ-11: "The operator asks to record an offer for a shop the product does not know" gives "Nothing is recorded; the operator sees MSG-08" (a test) |
 | R4 | PASS | REQ-04: "for no longer than 10 seconds"; REQ-05 covers unavailable and partial, REQ-06 repeat, REQ-08 unauthorized, REQ-02 empty, REQ-03 and REQ-11 error |
-| R5 | PASS | REQ-08: "A person who is not recognised as the local operator"; actors: "one test operator is set up in advance and is the only one recognised" (PDC-14); that this is a decision is settled by Q16 |
+| R5 | PASS | REQ-08: "A person who is not recognised as the local operator"; constraints, PDC-30: "One test operator is set up in advance, outside this item"; "Until the test operator is set up, every attempt to record an offer is refused with MSG-07" |
 | R6 | PASS | contracts: "No new boundary between services or external systems: the only parties are the local operator and the product"; what is kept is in REQ-01, REQ-05, REQ-06 and REQ-09 |
 | R7 | PASS | nfr: all eight areas are specified or N/A with why; REQ-08 for security; performance: "within 10 seconds" |
 | R7a | PASS | nfr Security, PDC-26: "kept as plain text exactly as stated and is never acted on as an instruction" |
 | R7b | PASS | PDC-28 flow: "until real shops are to be used; removed before then, not by the product in this item"; PDC-13 flow is carried from the outline |
-| R8 | PASS | ASM-15 was the only assumption still "open"; Q16 closes it as overridden: "This is a decision, not a checked fact". ASM-01 and ASM-09 are now facts, overridden (PDC-20, PDC-21); ASM-06 is an accepted risk with its sign |
-| R9 | PASS | open-questions: "None. The seven found while drafting were settled in readiness (PDC-14 and PDC-22 to PDC-27)"; the unknown shop is PDC-29 |
+| R8 | PASS | ASM-15 is now "overridden: One test operator is set up in advance, outside this item", as Q16 decided (PDC-30); no assumption is open; ASM-01 and ASM-09 are overridden (PDC-20, PDC-21); ASM-06 is an accepted risk with its sign |
+| R9 | PASS | open-questions: "None. The seven found while drafting were settled in readiness (PDC-14 and PDC-22 to PDC-27)"; PDC-30 and PDC-31 settle Q16 and Q17 |
 | R10 | PASS | non-goals, PDC-05: "reading a recorded offer back"; "Adjacent live PRDs: none. There is no live PRD" |
 | R11 | PASS | REQ-01: "The offer is recorded for that shop with the parts exactly as stated"; no control, layout, storage or framework is named |
 | R12 | PASS | actors: shop owner "Receives nothing from the product"; test reader "reads a copy of it outside the product"; REQ-10 covers viewing; PDC-14 covers setting up operators; nfr Migration: "there is no earlier offer record" |
 | R13 | PASS | CAP-01 to CAP-03: the catalogue has an "Operator and admin web console" and a backend; the PRD leaves the choice to the impact map (seams) |
 | R14 | PASS | CAP-01 lists JRN-01, JRN-02, JRN-03; JRN-01 has five numbered steps and ends "they see MSG-01"; CAP-03 lists JRN-04 |
-| R15 | PASS | PDC-03: "10 of the first 10 test offers can each be understood by a person who did not write it"; PDC-12: "2 or more of the first 10 test offers"; "no offer is longer than 40 words across all its parts"; carried |
+| R15 | FAIL | PDC-31: "the reader also says which stock promise each offer makes"; success-measure: "start and end dates, and whether the offer lasts while stock lasts or the shop holds the item in stock until the end date". The outline (Q3) still says "conditions, and start and end dates", so the carried words changed. The numbers, timing, guardrail (40 words) and kill limit (2 or more of 10, PDC-12) match |
 | R16 | PASS | MSG-08: "Says the offer was not recorded because the shop is not known, and says to state a shop the product knows"; MSG-04 covers the wait; MSG-05 says "to try again" |
 | R17 | PASS | STA-02: "today is from the start date through the end date inclusive"; lifecycle stages carried (PDC-11); "today" is the local date where the shop is (PDC-27) |
 | R18 | PASS | CAP-01 to CAP-03 serve SCP-01 to SCP-03; PDC-14: "later: one test operator is set up in advance"; the outline's later items are carried |
@@ -79,18 +73,23 @@ Every answer given for the owner is in `decisions.md`.
 | V1 | PASS | none | REQ-03: "Nothing is recorded; the operator sees MSG-03": a requirement, not a design; the MSG rows are wording rules |
 | V2 | PASS | none | non-goals, PDC-05: "Adjacent live PRDs: none. There is no live PRD"; docs/prd/ holds only this item's candidate |
 | V3 | PASS | none | REQ-01: "acceptable dates" is bounded by REQ-03 and "however many words it has" by its own cell; no unexplained hit |
-| V4 | PASS | none | REQ-01: "as STA-01 or STA-02 by its dates" now agrees with REQ-03 and with states: "A new offer is recorded as STA-01 or STA-02 only" |
-| V5 | PASS | none | REQ-04 cites REQ-05, REQ-01 cites STA-01, STA-02 and MSG-01, all defined; no closed OPQ is cited; prayog lint prd is clean |
-| H1 | PASS | none | success.counted_by "actor" agrees with PDC-03 "a person who did not write it"; data_flows basis "not-personal" agrees with REQ-09 "never a real person's name"; every item below holds |
+| V4 | PASS | none | success-measure adds the stock statement, and the limits of the check, the manifest's success.counted and PDC-31 say the same; REQ-01: "as STA-01 or STA-02 by its dates" agrees with states |
+| V5 | PASS | none | PDC-30 cites ASM-15 and PDC-31 refines PDC-03, all defined; no closed OPQ is cited; prayog lint prd is clean |
+| H1 | PASS | none | success.counted "whether the offer lasts while stock lasts or the shop holds the item in stock until the end date" agrees with PDC-31; ASM-15 "overridden" agrees with PDC-30; every item below holds |
 
-Material FAILs: **0**. Critical: **0**. Handover: **yes**.
+Material FAILs: **1** (R15). Critical: **0**. Handover: **no**.
 
-**Recommendation: handover**
+R15 passed in round 2. What changed is Q17, folded as PDC-31.
 
-1. Candidate 1 is handover yes: every R, V and H row passes and the lint is clean.
-2. The round 1 failures are fixed: no new boundary is stated (R6), ASM-01 and ASM-09 are facts (R8), and no offer is recorded as ended (V4).
+**Recommendation: reshape**
 
-**Also seen, not a failing row:** JRN-02 and JRN-03 do not say that the operator confirms the shop's agreement again when trying again. REQ-01 ("confirmed for this attempt") and the answer to Q9 already require it.
+1. Q17 changed the success measure that outline Q3 decided, and the outline does not carry the change yet (R15). The skill amends the outline through reshape.
+2. A revise of candidate 1 cannot clear this: the candidate already carries the answer, and the outdated words are in the outline.
+
+**Also seen, not failing rows**
+
+- Candidate 2 is a closed no-rival record, so it is not judged. Its lint fails with three `borrowed-answer` findings, for files it lists as read outside its read scope.
+- Candidate 2 says the text does not settle what happens when a part is changed after the shop's agreement is confirmed. REQ-07 refuses an offer recorded "without confirming that the shop agreed to it", which reads as the offer as finally stated, so no row fails. JRN-02 and JRN-03 do not show the operator confirming again.
 
 ## manifest
 
@@ -98,7 +97,7 @@ Material FAILs: **0**. Critical: **0**. Handover: **yes**.
 {
  "id": "INIT-MK47APP-002",
  "stage": "candidate-1",
- "round": 2,
+ "round": 3,
  "history": [
   {
    "round": 1,
@@ -109,6 +108,13 @@ Material FAILs: **0**. Critical: **0**. Handover: **yes**.
     "R8",
     "V4"
    ],
+   "consistency": false
+  },
+  {
+   "round": 2,
+   "candidate": 1,
+   "action": "handover",
+   "failed": [],
    "consistency": false
   }
  ],
@@ -135,21 +141,24 @@ Material FAILs: **0**. Critical: **0**. Handover: **yes**.
   "prayog-skills/references/manifest-core.md",
   "prayog-skills/references/ids.md",
   "prayog-skills/references/stop.md",
-  "prayog-skills/references/objective.md"
+  "prayog-skills/references/objective.md",
+  "docs/prd/INIT-MK47APP-002/2.md",
+  "docs/readiness/INIT-MK47APP-002/decisions.md",
+  "prayog-skills/delivery-contract.lock.json"
  ],
  "sources": [
   {
    "artifact": "prd-candidate",
    "repo": "mk47app/mk47app-meta",
    "path": "docs/prd/INIT-MK47APP-002/1.md",
-   "commit": "ab1f09dcb5e1686cb810d941db85224cd9fd5507",
+   "commit": "4c2e8b213414e3698a5e1ba1375be03bd5dcb0fb",
    "status": "unsigned"
   },
   {
    "artifact": "outline",
    "repo": "mk47app/mk47app-meta",
    "path": "docs/outline/INIT-MK47APP-002.md",
-   "commit": "ab1f09dcb5e1686cb810d941db85224cd9fd5507",
+   "commit": "4c2e8b213414e3698a5e1ba1375be03bd5dcb0fb",
    "status": "unsigned"
   }
  ],
@@ -168,7 +177,7 @@ Material FAILs: **0**. Critical: **0**. Handover: **yes**.
  "candidates": [
   {
    "n": 1,
-   "handover": "yes",
+   "handover": "no",
    "rows": {
     "R1": {
      "verdict": "PASS",
@@ -188,7 +197,7 @@ Material FAILs: **0**. Critical: **0**. Handover: **yes**.
     },
     "R5": {
      "verdict": "PASS",
-     "quote": "REQ-08: \"A person who is not recognised as the local operator\"; actors: \"one test operator is set up in advance and is the only one recognised\" (PDC-14); that this is a decision is settled by Q16"
+     "quote": "REQ-08: \"A person who is not recognised as the local operator\"; constraints, PDC-30: \"One test operator is set up in advance, outside this item\"; \"Until the test operator is set up, every attempt to record an offer is refused with MSG-07\""
     },
     "R6": {
      "verdict": "PASS",
@@ -209,11 +218,11 @@ Material FAILs: **0**. Critical: **0**. Handover: **yes**.
     },
     "R8": {
      "verdict": "PASS",
-     "quote": "ASM-15 was the only assumption still \"open\"; Q16 closes it as overridden: \"This is a decision, not a checked fact\". ASM-01 and ASM-09 are now facts, overridden (PDC-20, PDC-21); ASM-06 is an accepted risk with its sign"
+     "quote": "ASM-15 is now \"overridden: One test operator is set up in advance, outside this item\", as Q16 decided (PDC-30); no assumption is open; ASM-01 and ASM-09 are overridden (PDC-20, PDC-21); ASM-06 is an accepted risk with its sign"
     },
     "R9": {
      "verdict": "PASS",
-     "quote": "open-questions: \"None. The seven found while drafting were settled in readiness (PDC-14 and PDC-22 to PDC-27)\"; the unknown shop is PDC-29"
+     "quote": "open-questions: \"None. The seven found while drafting were settled in readiness (PDC-14 and PDC-22 to PDC-27)\"; PDC-30 and PDC-31 settle Q16 and Q17"
     },
     "R10": {
      "verdict": "PASS",
@@ -236,8 +245,8 @@ Material FAILs: **0**. Critical: **0**. Handover: **yes**.
      "quote": "CAP-01 lists JRN-01, JRN-02, JRN-03; JRN-01 has five numbered steps and ends \"they see MSG-01\"; CAP-03 lists JRN-04"
     },
     "R15": {
-     "verdict": "PASS",
-     "quote": "PDC-03: \"10 of the first 10 test offers can each be understood by a person who did not write it\"; PDC-12: \"2 or more of the first 10 test offers\"; \"no offer is longer than 40 words across all its parts\"; carried"
+     "verdict": "FAIL",
+     "quote": "PDC-31: \"the reader also says which stock promise each offer makes\"; success-measure: \"start and end dates, and whether the offer lasts while stock lasts or the shop holds the item in stock until the end date\". The outline (Q3) still says \"conditions, and start and end dates\", so the carried words changed. The numbers, timing, guardrail (40 words) and kill limit (2 or more of 10, PDC-12) match"
     },
     "R16": {
      "verdict": "PASS",
@@ -268,17 +277,17 @@ Material FAILs: **0**. Critical: **0**. Handover: **yes**.
     },
     "V4": {
      "verdict": "PASS",
-     "quote": "REQ-01: \"as STA-01 or STA-02 by its dates\" now agrees with REQ-03 and with states: \"A new offer is recorded as STA-01 or STA-02 only\"",
+     "quote": "success-measure adds the stock statement, and the limits of the check, the manifest's success.counted and PDC-31 say the same; REQ-01: \"as STA-01 or STA-02 by its dates\" agrees with states",
      "severity": "none"
     },
     "V5": {
      "verdict": "PASS",
-     "quote": "REQ-04 cites REQ-05, REQ-01 cites STA-01, STA-02 and MSG-01, all defined; no closed OPQ is cited; prayog lint prd is clean",
+     "quote": "PDC-30 cites ASM-15 and PDC-31 refines PDC-03, all defined; no closed OPQ is cited; prayog lint prd is clean",
      "severity": "none"
     },
     "H1": {
      "verdict": "PASS",
-     "quote": "success.counted_by \"actor\" agrees with PDC-03 \"a person who did not write it\"; data_flows basis \"not-personal\" agrees with REQ-09 \"never a real person's name\"; every item below holds",
+     "quote": "success.counted \"whether the offer lasts while stock lasts or the shop holds the item in stock until the end date\" agrees with PDC-31; ASM-15 \"overridden\" agrees with PDC-30; every item below holds",
      "severity": "none"
     }
    },
@@ -333,44 +342,40 @@ Material FAILs: **0**. Critical: **0**. Handover: **yes**.
  ],
  "context_gaps": {
   "1": 0,
-  "2": 0
+  "2": 0,
+  "3": 0
  },
  "consistency": false,
- "folds": [
+ "folds": [],
+ "regressions": [
   {
-   "q": "Q16",
-   "option": "C",
-   "change": "ASM-15 becomes overridden, with the note: \"One test operator is set up in advance, outside this item, by analogy with the preloaded test shop. This is a decision, not a checked fact: the intake says only that one test shop is preloaded and says nothing about an operator. Until the test operator is set up, every attempt to record an offer is refused with MSG-07. No one is named to do it yet.\" The constraints line on the test operator says the same. \"To settle beyond this item\" adds: who sets up the test operator, and by when. The summary no longer lists ASM-15 as open",
-   "targets": [
-    "ASM-15"
-   ],
-   "closes": [],
-   "new": []
+   "row": "R15",
+   "changed": [
+    "Q17",
+    "PDC-31"
+   ]
   }
  ],
- "regressions": [],
  "recommend": {
-  "action": "handover",
+  "action": "reshape",
   "reasons": [
    {
     "id": "1",
-    "text": "candidate 1 is handover yes: every R, V and H row passes and the lint is clean",
-    "candidate": 1
+    "text": "Q17 changed the success measure that outline Q3 decided, and the outline does not carry the change yet; the skill amends the outline through reshape",
+    "rows": [
+     "R15"
+    ]
    },
    {
     "id": "2",
-    "text": "the round 1 failures are fixed: no new boundary is stated (R6), ASM-01 and ASM-09 are facts (R8), and no offer is recorded as ended (V4)",
-    "rows": [
-     "R6",
-     "R8",
-     "V4"
-    ]
+    "text": "a revise of candidate 1 cannot clear this: the candidate already carries the answer, and the outdated words are in the outline",
+    "candidate": 1
    }
   ]
  },
  "handoff": {
   "stage": "run-readiness",
-  "outcome": "pass"
+  "outcome": "reshape"
  }
 }
 ```
