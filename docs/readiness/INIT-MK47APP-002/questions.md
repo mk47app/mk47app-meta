@@ -406,3 +406,26 @@ on-behalf-of: kmanoj845
 - targets: ASM-15
 - evidence: none
 - asked-to: PM
+
+## Q17 — Does the success check cover the stock statement? · round 2, 2 of 2
+
+- question: Should the success check also require the reader to say which stock promise each test offer makes: while stock lasts, or held in stock until the end date?
+- scenario: Deepak, the local operator, records an offer with its stock statement, which is a required part. The success check in PDC-03 (decision: the success measure, 10 of 10) asks a reader for the shop, items, price or discount, conditions, and start and end dates, but not the stock statement. So all 10 offers could pass while the reader cannot tell which promise any of them makes. The success measure was answered before the stock statement was decided, and no later question revisited the list. This came from the red team's attack on candidate 1.
+- example: Success is that 10 of the first 10 test offers can each be understood by a person who did not write it: without asking anyone, they correctly say the shop, items, price or discount, conditions, start and end dates, and whether the offer lasts while stock lasts or the shop holds the item until the end date.
+- recommendation: A — The stock promise decides whether a trip can be wasted, and the reader is already reading the same offer, so the product needs no extra work. It checks only that the promise can be read, not what a shopper expects from it, which stays an accepted risk.
+- rests-on: the success check lists no stock statement [observed: docs/outline/INIT-MK47APP-002.md, Q3]; an offer that states neither stock promise is not recorded, and the statement must be understood without asking the shop [observed: docs/outline/INIT-MK47APP-002.md, Q9]; a shopper understands what "while stock lasts" means for the trip [assumed: ASM-10]
+- options:
+
+| option | text | pros | cons |
+|---|---|---|---|
+| **A** | Add it: the reader must also say which stock promise the offer makes; 10 of 10 stays | The check covers every required part that bears on the trip | Changes a success measure already carried from the outline, and the check could now fail on one more part |
+| **B** | Leave it out: the check stays as written | Nothing in the outline or the PRD changes | The check can pass without showing that the stock promise can be read from the offer |
+
+- raiser: product-manager
+- blocks: true
+- kind: success
+- answer: A. Success is that 10 of the first 10 test offers can each be understood by a person who did not write it: without asking anyone, they correctly say the shop, items, price or discount, conditions, start and end dates, and whether the offer lasts while stock lasts or the shop holds the item in stock until the end date. The number (10 of 10), the timing, the 40-word guardrail and the kill limit do not change. This checks only that the reader can tell which stock promise the offer makes. It does not show what a shopper expects from "while stock lasts" (ASM-10, the assumption that a shopper understands it), which stays an accepted risk.
+- answered-by: acting
+- round: 2
+- applies-to: 1
+- targets: PDC-03
