@@ -14,10 +14,12 @@ services:
     owner: owners
     type: service
     description: Backend for MK47App — WhatsApp video intake, coupon claim and redemption
+    providesApis: [offers-api]
   mk47app-console:
     owner: owners
     type: frontend
     description: Operator and admin web console
+    consumesApis: [offers-api]
   mk47app-web:
     owner: owners
     type: frontend
